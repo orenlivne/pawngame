@@ -1,0 +1,70 @@
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P1p4/8/P7/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P1p4/8/P7/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1Pp1p3/8/P7/3PP3/8/8 b - - 0 1
+n=5 rule=loss pass racecheck positions=32060854
+  evaluator=reach    decided=13779004 (42.98%) contradicted_by_search=0
+  evaluator=triangle decided=13358642 (41.67%) contradicted_by_search=0
+  evaluator=cone     decided=13869243 (43.26%) contradicted_by_search=76
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P1p4/8/P7/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P1p4/8/P7/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1Pp1p3/8/P7/3PP3/8/8 b - - 0 1
+n=5 rule=draw pass racecheck positions=32060854
+  evaluator=reach    decided=13779004 (42.98%) contradicted_by_search=0
+  evaluator=triangle decided=13358642 (41.67%) contradicted_by_search=0
+  evaluator=cone     decided=13869243 (43.26%) contradicted_by_search=76
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p1p3/1P6/8/P7/3P4/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P2p3/8/P2P4/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/3p4/2P1p3/8/1P6/8/8/8 b - - 0 1
+n=5 rule=loss noep racecheck positions=11443214
+  evaluator=reach    decided=5199592 (45.44%) contradicted_by_search=0
+  evaluator=triangle decided=5043933 (44.08%) contradicted_by_search=0
+  evaluator=cone     decided=5229619 (45.70%) contradicted_by_search=19
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p1p3/1P6/8/P7/3P4/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P2p3/8/P2P4/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/3p4/2P1p3/8/1P6/8/8/8 b - - 0 1
+n=5 rule=draw noep racecheck positions=11443214
+  evaluator=reach    decided=5199592 (45.44%) contradicted_by_search=0
+  evaluator=triangle decided=5043933 (44.08%) contradicted_by_search=0
+  evaluator=cone     decided=5229619 (45.70%) contradicted_by_search=16
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p1p3/1P6/8/P7/3P4/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P2p3/8/P2P4/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/3p4/2P1p3/8/1P6/8/8/8 b - - 0 1
+n=5 rule=loss racecheck positions=12727660
+  evaluator=reach    decided=5937720 (46.65%) contradicted_by_search=0
+  evaluator=triangle decided=5742153 (45.12%) contradicted_by_search=0
+  evaluator=cone     decided=5969348 (46.90%) contradicted_by_search=18
+  mismatch mode=cone verdict=-1 true=1 fen=8/8/8/1p6/8/2p1P1P1/3P1P2/8 w - - 0 1
+  mismatch mode=cone verdict=-1 true=1 fen=8/8/8/6p1/8/5p2/4P3/8 w - - 0 1
+  mismatch mode=cone verdict=-1 true=1 fen=8/3p4/1p2P3/8/5P2/1P6/8/8 b - - 0 1
+maxpawns=6 rule=loss racefuzz positions=10680001
+  evaluator=reach    decided=9596773 (89.86%) contradicted_by_search=0
+  evaluator=triangle decided=9268067 (86.78%) contradicted_by_search=0
+  evaluator=cone     decided=9623250 (90.11%) contradicted_by_search=280
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p1p3/1P6/8/P7/3P4/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P2p3/8/P2P4/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/3p4/2P1p3/8/1P6/8/8/8 b - - 0 1
+n=5 rule=draw racecheck positions=12727660
+  evaluator=reach    decided=5937720 (46.65%) contradicted_by_search=0
+  evaluator=triangle decided=5742153 (45.12%) contradicted_by_search=0
+  evaluator=cone     decided=5969348 (46.90%) contradicted_by_search=16
+  mismatch mode=cone verdict=-1 true=1 fen=8/8/8/1p6/8/2p1P1P1/3P1P2/8 w - - 0 1
+  mismatch mode=cone verdict=-1 true=1 fen=8/8/8/6p1/8/5p2/4P3/8 w - - 0 1
+  mismatch mode=cone verdict=-1 true=1 fen=8/p7/1P6/8/2P5/8/8/8 b - - 0 1
+maxpawns=6 rule=draw racefuzz positions=10680001
+  evaluator=reach    decided=9596773 (89.86%) contradicted_by_search=0
+  evaluator=triangle decided=9268067 (86.78%) contradicted_by_search=0
+  evaluator=cone     decided=9623250 (90.11%) contradicted_by_search=243
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p2p2/1P1p4/8/P1P5/4P3/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P1p1p2/8/P1P1P3/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P2p3/8/P2P4/8/8/8 b - - 0 1
+n=6 rule=loss racecheck positions=498506497
+  evaluator=reach    decided=223867306 (44.91%) contradicted_by_search=0
+  evaluator=triangle decided=218079048 (43.75%) contradicted_by_search=0
+  evaluator=cone     decided=224797620 (45.09%) contradicted_by_search=484
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p2p2/1P1p4/8/P1P5/4P3/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P1p1p2/8/P1P1P3/8/8/8 b - - 0 1
+  mismatch mode=2 verdict=-1 true=1 fen=8/2p5/1P2p3/8/P2P4/8/8/8 b - - 0 1
+n=6 rule=draw racecheck positions=498506497
+  evaluator=reach    decided=223867306 (44.91%) contradicted_by_search=0
+  evaluator=triangle decided=218079048 (43.75%) contradicted_by_search=0
+  evaluator=cone     decided=224797620 (45.09%) contradicted_by_search=213

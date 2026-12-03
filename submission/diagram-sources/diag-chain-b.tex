@@ -1,0 +1,11 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{xskak}
+% Figure 2(b): as (a) with White's second pawn on b3 instead of b6.
+% R reaches b3 by a capture, but only behind P; R and Z(P) are disjoint.
+\begin{document}
+\chessboard[setfen={8/2p5/8/8/P7/1P6/8/8 b - - 0 1}, showmover=false, boardfontsize=13pt, label=true,
+  pgfstyle=color, color=black!35, colorbackfields={a5,a6,a7,a8,b5,b6,b7,b8},
+  pgfstyle=text, color=black, text=\large$\bullet$, markfields={c6,c5,c4,c3,c2,c1,b2,b1},
+  pgfstyle=border, color=black, linewidth=0.1em, markfields={a4,b3},
+  pgfstyle=straightmove, color=black, linewidth=0.12em, markmoves={c4-b3}]
+\end{document}

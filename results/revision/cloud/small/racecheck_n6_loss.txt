@@ -1,0 +1,18 @@
+### RACECHECK K=7 n=6 rule=loss
+board ranks=7
+n=6 rule=loss racecheck positions=89427599
+  evaluator=reach    decided=32105325 (35.90%) contradicted_by_search=0
+  evaluator=triangle decided=31600643 (35.34%) contradicted_by_search=0
+  evaluator=cone     decided=32229593 (36.04%) contradicted_by_search=0
+### RACECHECK K=6 n=6 rule=loss
+board ranks=6
+n=6 rule=loss racecheck positions=10174708
+  evaluator=reach    decided=2908181 (28.58%) contradicted_by_search=0
+  evaluator=triangle decided=2901752 (28.52%) contradicted_by_search=0
+  evaluator=cone     decided=2913376 (28.63%) contradicted_by_search=0
+### RACECHECK K=5 n=6 rule=loss
+board ranks=5
+n=6 rule=loss racecheck positions=374939
+  evaluator=reach    decided=42773 (11.41%) contradicted_by_search=0
+  evaluator=triangle decided=42773 (11.41%) contradicted_by_search=0
+  evaluator=cone     decided=42773 (11.41%) contradicted_by_search=0

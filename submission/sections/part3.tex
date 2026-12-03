@@ -1,0 +1,204 @@
+
+%%GEN:tab_stockfish%%
+
+\section{Results}\label{sec:results}
+
+Table~\ref{tab:results} gives the value of the $n$-versus-$n$ game under both
+rulesets. \revstart{}Under the loss rule, the sequence for
+$n=1,\dots,8$ is $B,B,B,W,B,W,W,W$: White wins for $n=6,7,8$ and for $n=4$. Under the
+draw rule the four odd games are drawn.\revend{} \rev{For $n=7$, a White win under the
+loss rule, White can force Black to run out of moves but cannot force a
+touchdown or the capture of all Black pawns.}
+
+\revstart
+Table~\ref{tab:results} also classifies every first move. Where White wins under both
+rules ($n=4,6,8$), the winning first moves are the same under both rules and
+every other first move loses; no first move draws. For $n=8$ the winning moves are $b4$, $c4$ and
+their mirror images $f4$, $g4$, and the remaining twelve first moves lose under
+both rules, in agreement with the note of Liedes \citeyear{liedes2016} for the draw
+rule. In the drawn games ($n=1,3,5,7$ under the draw rule) the first
+moves that hold the draw are both for $n=1$, five of six for $n=3$, two of ten
+for $n=5$, and five of fourteen for $n=7$; the others lose. Where Black wins, every first move loses.
+\revend
+
+%%GEN:tab_results%%
+
+\revstart{}Figure~\ref{fig:grid} shows one position from optimal play in each of the eight
+games.\revend{}
+
+\begin{figure*}[!tp]
+\centering
+\revcolor
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.0}
+\newcommand{\gl}[1]{\parbox[t]{0.235\textwidth}{\centering\footnotesize #1}}
+\begin{tabular}{cccc}
+\includegraphics[width=0.215\textwidth]{diag-grid-n1.pdf} & \includegraphics[width=0.215\textwidth]{diag-grid-n2.pdf} & \includegraphics[width=0.215\textwidth]{diag-grid-n3.pdf} & \includegraphics[width=0.215\textwidth]{diag-grid-n4.pdf} \\
+\gl{$n=1$\quad \rev{Black wins (loss rule); draw (draw rule)}\\ White to move has no legal move} &
+\gl{$n=2$\quad \rev{Black wins (both rules)}\\ \rev{$2\ldots$a\cx{}b4 wins: Black goes on to capture White's last pawn}} &
+\gl{$n=3$\quad \rev{Black wins (loss rule); draw (draw rule)}\\ \rev{Draw-rule line: Black to move has no legal move, a draw. Under the loss rule Black avoids this position and wins on another line}} &
+\gl{$n=4$\quad \rev{White wins (both rules)}\\ \rev{a\cx{}b6\,e.p.\ opens the $b$-file; every White move wins here, including a6}} \\[8pt]
+\includegraphics[width=0.215\textwidth]{diag-grid-n5.pdf} & \includegraphics[width=0.215\textwidth]{diag-grid-n6.pdf} & \includegraphics[width=0.215\textwidth]{diag-grid-n7.pdf} & \includegraphics[width=0.215\textwidth]{diag-grid-n8.pdf} \\
+\gl{$n=5$\quad \rev{Black wins (loss rule); draw (draw rule)}\\ White to move has no legal move} &
+\gl{$n=6$\quad \rev{White wins (both rules)}\\ \rev{c\cx{}b6\,e.p.\ is one of seven winning moves; White also wins here if passing is allowed}} &
+\gl{$n=7$\quad \rev{White wins (loss rule); draw (draw rule)}\\ Black to move has no legal move, although White has three pawns to one} &
+\gl{$n=8$\quad \rev{White wins (both rules)}\\ \rev{a\cx{}b6\,e.p., as for $n=4$}} \\
+\end{tabular}
+\caption{\rev{One position from a line of Appendix~\ref{app:pv} for each
+game. Each label gives the value of the $n$-pawn game from the starting position
+under the two rules, and what happens in the position shown.
+\textbf{Odd $n$:} the side to move has no legal move, which the loss rule scores
+as a loss and the draw rule as a draw. In each odd game the loss-rule winner
+can win only in this way, so the four odd values differ between the rules.
+\textbf{Even $n$:} for $n=4,6,8$ the arrow marks an en-passant capture by White
+that opens a file on which a passed pawn later appears. These positions are
+already won for White, and the capture shown is not the only winning move: in
+the $n=4$ position all eight White moves win, and in the $n=6$ position seven
+do. The same exchange recurs in all three White wins. For $n=2$ the
+corresponding exchange $2.b4$ fails: after $2\ldots a\cx{}b4$ (arrow) Black
+goes on to capture White's last pawn.}}
+\label{fig:grid}
+\end{figure*}
+
+\revstart
+Table~\ref{tab:scale} reports the size of each solve: the number of table
+entries after the root search, the number of interior nodes expanded, and the
+wall time.
+\revend
+
+%%GEN:tab_scale%%
+
+\revstart
+\subsection{Ablation}\label{sec:ablation}
+
+To see which components are needed, each was switched off in turn
+(Table~\ref{tab:ablation}). We use $n=6$ and $n=7$: for $n\le5$ every solve takes about a second or less, and for $n=8$ the configuration with all three
+accelerations off would store about $36$ times the states of the full
+configuration, about $0.9$\,TB, more than the memory of the machine. For $n=8$
+only the race test was switched off (paragraph ``Race test'' below).
+
+%%GEN:tab_ablation%%
+
+%%GEN:ablation_text%%
+
+\subsection{Longest resistance}\label{sec:dtw}
+
+For each decided game we computed the \emph{depth to win}: the number of plies to the end of the game when the winner
+plays to finish as soon as possible and the loser to hold out as long as
+possible. It is found by iterative deepening on a bound $D$, asking whether the
+winner can force the end of the game within $D$ plies, with a transposition
+table that stores for each position the bounds proved so far; the race test is
+used only to stop the search at positions where it shows that the side to move
+cannot win, or cannot lose.
+
+%%GEN:dtw_text%%
+
+\subsection{Boards with fewer ranks}\label{sec:small}
+
+The $n$-pawn game uses only $n$ files of the board, so a natural extension is
+to boards with fewer ranks. We solved the game on boards of $n$ files and $K$ ranks for
+$K=4,\dots,7$ and $n=1,\dots,8$ under both rules. White starts on the second
+rank and promotes on rank $K$; Black starts on rank $K-1$ and promotes on the
+first; all other rules are unchanged. For $K=4$ the phalanxes are in contact at
+the start, so every first move is a capture, and a double step from the
+starting rank reaches the last rank. Table~\ref{tab:small} gives the values.
+
+%%GEN:tab_small%%
+
+Under the draw rule White wins on no board with fewer than eight ranks, and for
+$K=5$ and $K=7$ every game is drawn. Under the loss rule the value depends more
+on $K$ than on $n$: Black wins for every $n\ge2$ when $K=4$ or $K=6$, and White
+wins for every $n\ge2$ when $K=7$. The parity of the gap does not account for
+this by itself, since with a gap of four ranks ($K=8$) White wins for $n=4$ and
+$n\ge6$.
+
+\paragraph{The race test on fewer ranks.} Definitions~\ref{def:reach}
+and~\ref{def:passer}, Lemma~\ref{lem:passer} and the first case of
+Theorem~\ref{thm:race} do not depend on the number of ranks. The en-passant
+paragraph in the proof of the second case does: on eight ranks a pawn that can
+be captured en passant is four moves from promotion and the capturing pawn
+three, so the pawn that has just made its double step cannot be a passer with $b<c_w$. With six or fewer ranks it can, and
+the exhaustive check found positions on which the test then gives a wrong
+verdict. For $K<8$ the program therefore does not apply the condition $b<c_w$ of Theorem~\ref{thm:race}
+when the side to move has an en-passant capture, so that every verdict it uses
+follows from Lemma~\ref{lem:passer} directly.
+
+\paragraph{Verification.} %%GEN:small_verify%%
+
+%%GEN:small_text%%
+\revend
+
+\section{What it means to chess players}\label{sec:chess}
+
+\revstart
+\paragraph{White's winning first moves.} Where White wins, every winning
+first move is a double step: $b4$ or $c4$ with four pawns, $c4$ or
+$d4$ with six, $c4$ or $e4$ with seven, and $b4$, $c4$, $f4$ or $g4$ with
+eight. The central moves $d4$ and $e4$ lose the eight-pawn game. The winning
+moves share their names with the English and Sokolsky openings, but nothing
+more should be read into this: there are no pieces, and the aim is a passed
+pawn.
+
+\paragraph{The winner ends with a passed pawn the defender cannot answer.}
+In the White wins for $n=4,6,8$ the lines of Appendix~\ref{app:pv} follow a common course.
+White exchanges pawns on one wing so that a file opens, obtains a passed pawn
+there, and has enough pawns left elsewhere to capture or block Black's most
+advanced pawn. The four-pawn game shows this
+(Figure~\ref{fig:break}). In these lines White gives up pawns to open a file or to gain a move.
+\revend
+
+\begin{figure}[!tb]
+\centering
+\revcolor
+\includegraphics{diag-break.pdf}
+\caption{Position from the four-pawn game after
+\texttt{1.b4 a5 2.b\cx{}a5 b5 3.a\cx{}b6}\,e.p.\ \texttt{c\cx{}b6 4.a4 b5 5.a\cx{}b5 d5 6.b6},
+Black to move. White's $b$-pawn is passed: no Black pawn stands on the $a$-,
+$b$- or $c$-file, \rev{and none can reach them}. Black's $d$-pawn is not passed,
+because White's $c$- and $d$-pawns stop it: after \texttt{6\dots d4 7.b7 d3
+8.c\cx{}d3} Black has no pawn left.}
+\label{fig:break}
+\end{figure}
+
+\revstart
+\paragraph{En passant changes the result.} We re-solved every game with en
+passant removed from the rules (Table~\ref{tab:noep}). Four of the sixteen
+values change. Under the draw rule all three White wins ($n=4,6,8$) become
+draws. Under the loss rule White keeps the wins at $n=4,6,8$, but the seven-pawn game changes from a White win to a Black
+win. For $n=8$ under the draw rule this agrees with the statement of Liedes
+\citeyear{liedes2016} that the game is a draw without en passant.
+\revend
+
+\begin{table*}
+\centering
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{c cc cc}
+\toprule
+ & \multicolumn{2}{c}{loss rule} & \multicolumn{2}{c}{draw rule} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+$n$ & with e.p. & no e.p. & with e.p. & no e.p. \\
+\midrule
+1 & Black & Black & $\tfrac12$ & $\tfrac12$ \\
+2 & Black & Black & Black & Black \\
+3 & Black & Black & $\tfrac12$ & $\tfrac12$ \\
+4 & White & White & White & $\mathbf{\tfrac12}$ \\
+5 & Black & Black & $\tfrac12$ & $\tfrac12$ \\
+6 & White & White & White & $\mathbf{\tfrac12}$ \\
+7 & White & $\mathbf{Black}$ & $\tfrac12$ & $\tfrac12$ \\
+8 & White & White & White & $\mathbf{\tfrac12}$ \\
+\bottomrule
+\end{tabular}
+\caption{Game value with and without en passant, under both rules. \rev{Removing en
+passant changes four values} (bold): every White win under the draw rule ($n=4,6,8$,
+each White$\rightarrow$draw) and the seven-pawn game under the loss rule
+(White$\rightarrow$Black).}
+\label{tab:noep}
+\end{table*}
+
+\paragraph{Comparing the two rules classifies each result.} The rulesets differ
+only in whether having no move is a loss or a draw. \revstart{}Where the values
+agree---$n=2$ (Black), and $n=4$, $n=6$, $n=8$
+(White)---the result is reached by promotion or capture and does not depend on that
+convention. Where they differ---$n=1,3,5,7$, each decisive under the loss
+rule but drawn under the draw rule---the loss-rule winner prevails only by forcing
+the opponent to have no legal move.\revend{}

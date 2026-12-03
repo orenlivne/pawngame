@@ -16,8 +16,8 @@ the crux:
 * **draw-rule** (chess stalemate): no legal move = a **draw**. (This is what an
   earlier version of this repo assumed.)
 
-**Key fact.** Every legal move advances a pawn, and each of the ≤16 pawns advances
-at most 6 times, so **every game ends within ≤96 plies** — the position graph is a
+**Key fact.** Every legal move advances a pawn, and each of the ≤16 pawns makes at
+most 5 moves that do not end the game, so **every game ends within ≤81 plies** — the position graph is a
 finite DAG with no repetitions. Under the loss-rule there are therefore **no draws
 at all**: every start is a forced win for one side.
 

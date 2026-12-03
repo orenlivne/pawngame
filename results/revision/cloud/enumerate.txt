@@ -1,0 +1,11 @@
+n=1 enumerate sym=0 colorsym=0 positions=10 (nonterminal=7 terminal=3) moves=10 meanbranch=1.429 longest_game=4 0.0s
+n=2 enumerate sym=0 colorsym=0 positions=586 (nonterminal=529 terminal=57) moves=990 meanbranch=1.871 longest_game=17 0.0s
+n=3 enumerate sym=0 colorsym=0 positions=25993 (nonterminal=25201 terminal=792) moves=66585 meanbranch=2.642 longest_game=28 0.1s
+n=4 enumerate sym=0 colorsym=0 positions=1160054 (nonterminal=1148700 terminal=11354) moves=3994088 meanbranch=3.477 longest_game=38 2.6s
+n=5 enumerate sym=0 colorsym=0 positions=48221565 (nonterminal=48073146 terminal=148419) moves=210699948 meanbranch=4.383 longest_game=47 30.8s
+n=1 enumerate sym=1 colorsym=1 positions=8 (nonterminal=6 terminal=2) moves=9 meanbranch=1.500 longest_game=4 0.0s
+n=2 enumerate sym=1 colorsym=1 positions=181 (nonterminal=163 terminal=18) moves=314 meanbranch=1.926 longest_game=17 0.0s
+n=3 enumerate sym=1 colorsym=1 positions=7533 (nonterminal=7314 terminal=219) moves=19608 meanbranch=2.681 longest_game=28 0.1s
+n=4 enumerate sym=1 colorsym=1 positions=316153 (nonterminal=313137 terminal=3016) moves=1099272 meanbranch=3.511 longest_game=38 1.2s
+n=5 enumerate sym=1 colorsym=1 positions=12766123 (nonterminal=12727660 terminal=38463) moves=56034373 meanbranch=4.403 longest_game=47 32.2s
+n=6 enumerate sym=1 colorsym=1 positions=498984874 (nonterminal=498506497 terminal=478377) moves=2650588204 meanbranch=5.317 longest_game=57 620.1s

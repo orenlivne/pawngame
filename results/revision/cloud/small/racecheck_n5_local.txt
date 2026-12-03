@@ -1,0 +1,144 @@
+### RACECHECK K=4 n=5 rule=loss 
+board ranks=4
+n=5 rule=loss racecheck positions=265
+  evaluator=reach    decided=0 (0.00%) contradicted_by_search=0
+  evaluator=triangle decided=0 (0.00%) contradicted_by_search=0
+  evaluator=cone     decided=0 (0.00%) contradicted_by_search=0
+### RACECHECK K=4 n=5 rule=loss --noep
+board ranks=4
+n=5 rule=loss noep racecheck positions=265
+  evaluator=reach    decided=0 (0.00%) contradicted_by_search=0
+  evaluator=triangle decided=0 (0.00%) contradicted_by_search=0
+  evaluator=cone     decided=0 (0.00%) contradicted_by_search=0
+### RACECHECK K=4 n=5 rule=loss --pass
+board ranks=4
+n=5 rule=loss pass racecheck positions=960
+  evaluator=reach    decided=0 (0.00%) contradicted_by_search=0
+  evaluator=triangle decided=0 (0.00%) contradicted_by_search=0
+  evaluator=cone     decided=0 (0.00%) contradicted_by_search=0
+### RACECHECK K=4 n=5 rule=draw 
+board ranks=4
+n=5 rule=draw racecheck positions=265
+  evaluator=reach    decided=0 (0.00%) contradicted_by_search=0
+  evaluator=triangle decided=0 (0.00%) contradicted_by_search=0
+  evaluator=cone     decided=0 (0.00%) contradicted_by_search=0
+### RACECHECK K=4 n=5 rule=draw --noep
+board ranks=4
+n=5 rule=draw noep racecheck positions=265
+  evaluator=reach    decided=0 (0.00%) contradicted_by_search=0
+  evaluator=triangle decided=0 (0.00%) contradicted_by_search=0
+  evaluator=cone     decided=0 (0.00%) contradicted_by_search=0
+### RACECHECK K=4 n=5 rule=draw --pass
+board ranks=4
+n=5 rule=draw pass racecheck positions=960
+  evaluator=reach    decided=0 (0.00%) contradicted_by_search=0
+  evaluator=triangle decided=0 (0.00%) contradicted_by_search=0
+  evaluator=cone     decided=0 (0.00%) contradicted_by_search=0
+### RACECHECK K=5 n=5 rule=loss 
+board ranks=5
+n=5 rule=loss racecheck positions=28720
+  evaluator=reach    decided=4586 (15.97%) contradicted_by_search=0
+  evaluator=triangle decided=4586 (15.97%) contradicted_by_search=0
+  evaluator=cone     decided=4586 (15.97%) contradicted_by_search=0
+### RACECHECK K=5 n=5 rule=loss --noep
+board ranks=5
+n=5 rule=loss noep racecheck positions=25468
+  evaluator=reach    decided=4669 (18.33%) contradicted_by_search=0
+  evaluator=triangle decided=4669 (18.33%) contradicted_by_search=0
+  evaluator=cone     decided=4669 (18.33%) contradicted_by_search=0
+### RACECHECK K=5 n=5 rule=loss --pass
+board ranks=5
+n=5 rule=loss pass racecheck positions=105147
+  evaluator=reach    decided=22850 (21.73%) contradicted_by_search=0
+  evaluator=triangle decided=22850 (21.73%) contradicted_by_search=0
+  evaluator=cone     decided=22850 (21.73%) contradicted_by_search=0
+### RACECHECK K=5 n=5 rule=draw 
+board ranks=5
+n=5 rule=draw racecheck positions=28720
+  evaluator=reach    decided=4586 (15.97%) contradicted_by_search=0
+  evaluator=triangle decided=4586 (15.97%) contradicted_by_search=0
+  evaluator=cone     decided=4586 (15.97%) contradicted_by_search=0
+### RACECHECK K=5 n=5 rule=draw --noep
+board ranks=5
+n=5 rule=draw noep racecheck positions=25468
+  evaluator=reach    decided=4669 (18.33%) contradicted_by_search=0
+  evaluator=triangle decided=4669 (18.33%) contradicted_by_search=0
+  evaluator=cone     decided=4669 (18.33%) contradicted_by_search=0
+### RACECHECK K=5 n=5 rule=draw --pass
+board ranks=5
+n=5 rule=draw pass racecheck positions=105147
+  evaluator=reach    decided=22850 (21.73%) contradicted_by_search=0
+  evaluator=triangle decided=22850 (21.73%) contradicted_by_search=0
+  evaluator=cone     decided=22850 (21.73%) contradicted_by_search=0
+### RACECHECK K=6 n=5 rule=loss 
+board ranks=6
+n=5 rule=loss racecheck positions=477352
+  evaluator=reach    decided=158373 (33.18%) contradicted_by_search=0
+  evaluator=triangle decided=157910 (33.08%) contradicted_by_search=0
+  evaluator=cone     decided=158740 (33.25%) contradicted_by_search=0
+### RACECHECK K=6 n=5 rule=loss --noep
+board ranks=6
+n=5 rule=loss noep racecheck positions=413118
+  evaluator=reach    decided=150616 (36.46%) contradicted_by_search=0
+  evaluator=triangle decided=150153 (36.35%) contradicted_by_search=0
+  evaluator=cone     decided=150983 (36.55%) contradicted_by_search=0
+### RACECHECK K=6 n=5 rule=loss --pass
+board ranks=6
+n=5 rule=loss pass racecheck positions=1227116
+  evaluator=reach    decided=405492 (33.04%) contradicted_by_search=0
+  evaluator=triangle decided=404139 (32.93%) contradicted_by_search=0
+  evaluator=cone     decided=406718 (33.14%) contradicted_by_search=0
+### RACECHECK K=6 n=5 rule=draw 
+board ranks=6
+n=5 rule=draw racecheck positions=477352
+  evaluator=reach    decided=158373 (33.18%) contradicted_by_search=0
+  evaluator=triangle decided=157910 (33.08%) contradicted_by_search=0
+  evaluator=cone     decided=158740 (33.25%) contradicted_by_search=0
+### RACECHECK K=6 n=5 rule=draw --noep
+board ranks=6
+n=5 rule=draw noep racecheck positions=413118
+  evaluator=reach    decided=150616 (36.46%) contradicted_by_search=0
+  evaluator=triangle decided=150153 (36.35%) contradicted_by_search=0
+  evaluator=cone     decided=150983 (36.55%) contradicted_by_search=0
+### RACECHECK K=6 n=5 rule=draw --pass
+board ranks=6
+n=5 rule=draw pass racecheck positions=1227116
+  evaluator=reach    decided=405492 (33.04%) contradicted_by_search=0
+  evaluator=triangle decided=404139 (32.93%) contradicted_by_search=0
+  evaluator=cone     decided=406718 (33.14%) contradicted_by_search=0
+### RACECHECK K=7 n=5 rule=loss 
+board ranks=7
+n=5 rule=loss racecheck positions=3010955
+  evaluator=reach    decided=1184226 (39.33%) contradicted_by_search=0
+  evaluator=triangle decided=1159989 (38.53%) contradicted_by_search=0
+  evaluator=cone     decided=1190039 (39.52%) contradicted_by_search=0
+### RACECHECK K=7 n=5 rule=loss --noep
+board ranks=7
+n=5 rule=loss noep racecheck positions=2633334
+  evaluator=reach    decided=1113344 (42.28%) contradicted_by_search=0
+  evaluator=triangle decided=1096079 (41.62%) contradicted_by_search=0
+  evaluator=cone     decided=1118607 (42.48%) contradicted_by_search=0
+### RACECHECK K=7 n=5 rule=loss --pass
+board ranks=7
+n=5 rule=loss pass racecheck positions=7371296
+  evaluator=reach    decided=2833328 (38.44%) contradicted_by_search=0
+  evaluator=triangle decided=2784538 (37.78%) contradicted_by_search=0
+  evaluator=cone     decided=2849408 (38.66%) contradicted_by_search=0
+### RACECHECK K=7 n=5 rule=draw 
+board ranks=7
+n=5 rule=draw racecheck positions=3010955
+  evaluator=reach    decided=1184226 (39.33%) contradicted_by_search=0
+  evaluator=triangle decided=1159989 (38.53%) contradicted_by_search=0
+  evaluator=cone     decided=1190039 (39.52%) contradicted_by_search=0
+### RACECHECK K=7 n=5 rule=draw --noep
+board ranks=7
+n=5 rule=draw noep racecheck positions=2633334
+  evaluator=reach    decided=1113344 (42.28%) contradicted_by_search=0
+  evaluator=triangle decided=1096079 (41.62%) contradicted_by_search=0
+  evaluator=cone     decided=1118607 (42.48%) contradicted_by_search=0
+### RACECHECK K=7 n=5 rule=draw --pass
+board ranks=7
+n=5 rule=draw pass racecheck positions=7371296
+  evaluator=reach    decided=2833328 (38.44%) contradicted_by_search=0
+  evaluator=triangle decided=2784538 (37.78%) contradicted_by_search=0
+  evaluator=cone     decided=2849408 (38.66%) contradicted_by_search=0

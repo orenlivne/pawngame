@@ -1,0 +1,8 @@
+n=1 sampledepth samples=2000000 maxdepth=4 meandepth=3.00 stddepth=0.71 meanbranch=1.667 maxbranch=2 log10_b^d=0.7 log10tree=0.6
+n=2 sampledepth samples=2000000 maxdepth=17 meandepth=9.76 stddepth=3.26 meanbranch=2.432 maxbranch=4 log10_b^d=3.8 log10tree=3.2
+n=3 sampledepth samples=2000000 maxdepth=26 meandepth=14.22 stddepth=3.40 meanbranch=3.499 maxbranch=7 log10_b^d=7.7 log10tree=6.8
+n=4 sampledepth samples=2000000 maxdepth=35 meandepth=18.74 stddepth=3.48 meanbranch=4.592 maxbranch=10 log10_b^d=12.4 log10tree=11.1
+n=5 sampledepth samples=2000000 maxdepth=40 meandepth=22.86 stddepth=3.72 meanbranch=5.750 maxbranch=12 log10_b^d=17.4 log10tree=15.8
+n=6 sampledepth samples=2000000 maxdepth=45 meandepth=26.76 stddepth=4.11 meanbranch=6.947 maxbranch=15 log10_b^d=22.5 log10tree=20.8
+n=7 sampledepth samples=2000000 maxdepth=51 meandepth=30.48 stddepth=4.60 meanbranch=8.177 maxbranch=17 log10_b^d=27.8 log10tree=26.0
+n=8 sampledepth samples=2000000 maxdepth=57 meandepth=34.08 stddepth=5.14 meanbranch=9.431 maxbranch=19 log10_b^d=33.2 log10tree=31.3

@@ -1,7 +1,7 @@
 # Cover letter — ICGA Journal submission
 
 Oren Livne
-Pine Birch Analytics, LLC, 35 Kelinger Rd, Churchville, PA 18966-1033, USA
+Pine Birch Analytics, LLC, 528 Sprague Rd, Penn Valley, PA 19072-1235, USA
 oren.livne@gmail.com · ORCID 0000-0001-6700-483X
 
 24 September 2026

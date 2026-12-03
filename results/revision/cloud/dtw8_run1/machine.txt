@@ -1,0 +1,8 @@
+BUILD_OK
+machine: 32 vCPU, 251 GB, Intel(R) Xeon(R) CPU @ 2.80GHz
+CPU @ 2.0GHz
+started: Thu Dec  3 14:28:56 UTC 2026
+Debian clang version 14.0.6
+bits: loss 32, draw 31 (per process)
+n=6 rule=loss dtw root: WHITE wins in 27 plies nodes=31654211 stored=21067916 19.4s
+n=6 rule=loss dtw root: WHITE wins in 26 plies nodes=24548788 stored=16636532 14.7s

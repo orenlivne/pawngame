@@ -1,0 +1,15 @@
+1 loss B theory=+1  W=100 D=0 L=0
+1 draw W theory=+0  W=0 D=100 L=0
+2 loss B theory=+1  W=100 D=0 L=0
+2 draw B theory=+1  W=100 D=0 L=0
+3 loss B theory=+1  W=100 D=0 L=0
+3 draw W theory=+0  W=61 D=39 L=0
+4 loss W theory=+1  W=100 D=0 L=0
+4 draw W theory=+1  W=100 D=0 L=0
+5 loss B theory=+1  W=100 D=0 L=0
+5 draw W theory=+0  W=95 D=5 L=0
+6 loss W theory=+1  W=100 D=0 L=0
+6 draw W theory=+1  W=100 D=0 L=0
+7 loss W theory=+1  W=100 D=0 L=0
+7 draw W theory=+0  W=99 D=1 L=0
+8 loss W theory=+1  W=100 D=0 L=0

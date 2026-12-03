@@ -1,0 +1,12 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{xskak}
+% Figure 2(a): the reviewer's position, Black to move, P = White's a4 pawn.
+% Shaded: front zone Z(P).  Framed: squares of White's pawns (the set O).
+% Dots: empty squares of the reachable set R (R also contains c7, b6 and a4).
+\begin{document}
+\chessboard[setfen={8/2p5/1P6/8/P7/8/8/8 b - - 0 1}, showmover=false, boardfontsize=13pt, label=true,
+  pgfstyle=color, color=black!35, colorbackfields={a5,a6,a7,a8,b5,b6,b7,b8},
+  pgfstyle=text, color=black, text=\large$\bullet$, markfields={c6,c5,c4,c3,c2,c1,b5,b4,b3,b2,b1,a3,a2,a1},
+  pgfstyle=border, color=black, linewidth=0.1em, markfields={a4,b6},
+  pgfstyle=straightmove, color=black, linewidth=0.12em, markmoves={c7-b6}]
+\end{document}
