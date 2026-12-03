@@ -9,7 +9,7 @@ python3 results/revision/make_tables.py > /dev/null
 mkdir -p $U/latex_source
 rm -f $U/latex_source/* $U/latex_source.zip
 cp $S/pawngame_sage.pdf $S/pawngame_sage_marked.pdf $U/
-python3 results/revision/make_letter.py $U
+[ -f $S/response_to_reviewers.md ] && python3 results/revision/make_letter.py $U
 cp $S/pawngame_sage.tex $S/sagej.cls $S/mslapa.sty $U/latex_source/
 for f in $(grep -o 'diag-[a-z0-9-]*\.pdf' $S/pawngame_sage.tex | sort -u); do cp $S/$f $U/latex_source/; done
 # the source must compile on its own, in an empty directory

@@ -36,11 +36,17 @@ def test_signature_keeps_its_line_break():
     assert ml.blocks(["Sincerely,", "Oren Livne"]) == ["Sincerely,\\\\\nOren Livne"]
 
 
+# the reply letter quotes the reviewers and is not kept on the public main branch
+needs_letter = pytest.mark.skipif(not os.path.exists(ml.SRC), reason="reply letter not in this checkout")
+
+
+@needs_letter
 def test_letter_is_addressed_to_the_editor_only():
     text = open(ml.SRC).read()
     assert "\nDear Dr. Winands,\n" in text and "Hartisch" not in text
 
 
+@needs_letter
 @pytest.mark.skipif(shutil.which("pdflatex") is None, reason="pdflatex not installed")
 def test_letter_builds(tmp_path):
     pdf = ml.build(str(tmp_path))
