@@ -1,0 +1,26 @@
+TITLE
+Exact Solution of the Pawn Game for up to Eight Pawns per Side
+
+RUNNING HEAD
+Livne
+
+ABSTRACT (199 words)
+The pawn game is chess played with pawns only, on the standard 8 x 8 board. We solve it for n=1,...,8 pawns per side under two rules for a player who has no legal move: a loss, or a draw as in chess. Under the loss rule there are no draws; White wins for n=4,6,7,8 and Black for n=1,2,3,5. Under the draw rule White wins for n=4,6,8, Black for n=2, and the odd cases are drawn; the eight-pawn value agrees with an earlier unpublished computation. We give the value of every first move, longest-resistance lines for n<=7, and the effect of removing en passant, which changes four of the sixteen values. The eight-pawn game has an estimated 2.5 x 10^12 reachable positions. The solver is an alpha-beta search with symmetry reduction and a static test for decided pawn races. The test is proved correct and checked exhaustively for n<=6; it speeds up the loss-rule search about threefold but is not required. A variant in which a player may pass is a first-player win under the loss rule (n<=8) and a draw under the draw rule (n<=7). With four to seven ranks White wins no game under the draw rule.
+
+KEYWORDS
+pawn game; solved games; game complexity; passed-pawn race; en passant; alpha-beta search; transposition table; chess endgames
+
+AUTHOR (corresponding, sole)
+Oren Livne
+Pine Birch Analytics, LLC, Penn Valley, PA, USA
+528 Sprague Rd, Penn Valley, PA 19072-1235, USA
+ORCID 0000-0001-6700-483X
+
+DECLARATION OF CONFLICTING INTERESTS
+The author declares no potential conflicts of interest with respect to the research, authorship, and/or publication of this article.
+
+FUNDING
+The author received no financial support for the research, authorship, and/or publication of this article.
+
+DATA AVAILABILITY
+The solver, the reference implementation, the raw result files and the manuscript source are openly available at https://github.com/orenlivne/pawngame

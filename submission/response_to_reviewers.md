@@ -3,7 +3,7 @@
 **Manuscript ICG-26-0069**, "Exact Solution of the Pawn Game for up to Eight Pawns per Side"
 Oren Livne
 
-Dear Prof. Winands, dear Dr. Hartisch,
+Dear Dr. Winands,
 
 Thank you for the opportunity to revise the manuscript, and thank you to both
 reviewers for their reports. This letter has three parts:
@@ -633,7 +633,7 @@ line.
 
 **Abstract.** Rewritten (under 200 words). Added: the 8 × 8 board; the draw-rule
 values; agreement with an earlier unpublished computation; first-move values
-and lines of longest resistance; the complexity figures; the exhaustive check
+and longest-resistance lines for n ≤ 7; the complexity figures; the exhaustive check
 of the race test; the ablation result; the draw-rule result on boards with four
 to seven ranks. Removed: "previously open"; the
 description of the winning technique; the statement that the solver was

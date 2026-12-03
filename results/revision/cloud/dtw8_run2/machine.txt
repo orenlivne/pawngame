@@ -1,0 +1,7 @@
+BUILD_OK
+machine: 32 vCPU, 251 GB
+started: Thu Dec  3 16:03:38 UTC 2026
+resume: 0
+n=6 rule=loss dtw root: WHITE wins in 27 plies nodes=31654211 stored=21067916 18.6s
+n=6 rule=loss dtw root: WHITE wins in 26 plies nodes=24548788 stored=16636532 98.4s
+resumed: n=6 rule=loss dtw root: WHITE wins in 26 plies nodes=24548788 stored=16636532 3.4s

@@ -543,10 +543,10 @@ a longest defence at every move. The outcome and the length are given after
 each line.
 \revend
 
-Notation: a straight push is written as its destination square; a
+\revstart{}Notation: a straight push is written as its destination square; a
 diagonal move is a capture, written as the file of the capturing pawn, $\times$ and the destination square, with \texttt{e.p.} for en
 passant; $\ddagger$ marks the touchdown that ends the game. White's moves are
-numbered.
+numbered.\revend{}
 
 \revstart
 \subsection*{Loss rule}

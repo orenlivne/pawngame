@@ -64,9 +64,9 @@ solve, we record the eight-pawn draw as a conjecture.}}
 \title{Exact Solution of the Pawn Game for up to Eight Pawns per Side}
 
 \author{Oren Livne\affilnum{1}}
-\affiliation{\affilnum{1}Pine Birch Analytics, LLC, Penn Valley, PA, USA}
-\corrauth{Oren Livne, Pine Birch Analytics, LLC, 528 Sprague Rd, Penn Valley, PA
-19072-1235, USA. ORCID iD: 0000-0001-6700-483X.}
+\affiliation{\affilnum{1}Pine Birch Analytics, LLC, \rev{Penn Valley}, PA, USA}
+\corrauth{Oren Livne, Pine Birch Analytics, LLC, \rev{528 Sprague Rd, Penn Valley, PA
+19072-1235}, USA. ORCID iD: 0000-0001-6700-483X.}
 \email{oren.livne@gmail.com}
 
 \begin{abstract}
@@ -77,7 +77,7 @@ who has no legal move: a loss, or a draw as in chess. Under the loss rule there
 are no draws; White wins for $n=4,6,7,8$ and Black for $n=1,2,3,5$. Under the
 draw rule White wins for $n=4,6,8$, Black for $n=2$, and the odd cases are
 drawn; the eight-pawn value agrees with an earlier unpublished computation. We
-give the value of every first move, lines of longest resistance, and the effect
+give the value of every first move, longest-resistance lines for $n\le7$, and the effect
 of removing en passant, which changes four of the sixteen values. The eight-pawn
 game has an estimated \ABSstate{} reachable positions. The solver is an alpha--beta
 search with symmetry reduction and a static test for decided pawn races. The test is proved correct and checked exhaustively for
@@ -243,10 +243,12 @@ A player wins by (a) advancing a pawn to the opponent's back rank
 opponent with no legal move. Rule~(c) is where the two rulesets diverge:
 
 \begin{itemize}
+  \revstart{}
   \item \textbf{loss rule}: a player with no legal move loses
   \rev{\cite{chevannes2013,pawngame}};
   \item \textbf{draw rule}: a player with no legal move draws, as in a chess
   stalemate \rev{\cite{liedes2016}}.
+\revend{}
 \end{itemize}
 
 \rev{Other conventions exist. In the rules given by Chess Corner
@@ -300,7 +302,7 @@ information is determined.
 \end{proof}
 
 Proposition~\ref{prop:finite} bounds the search depth and guarantees that
-memoized negamax terminates; Corollary~\ref{cor:nodraw} reduces the loss-rule
+memoized negamax terminates; Corollary~\ref{cor:nodraw} \rev{reduces the loss-rule}
 search to a two-valued computation.
 
 \revstart
@@ -394,7 +396,7 @@ far the moved pawn has advanced.}
 \paragraph{Terminals.} A node returns without search when the side to move has no
 pawn (loss), the opponent has no pawn (win), a touchdown move exists (win), or no
 legal move exists (loss or draw by ruleset). These are the only rules the value
-depends on; everything else comes from the accelerations of Section~\ref{sec:pruning}.
+depends on; everything else comes from the \rev{accelerations of Section~\ref{sec:pruning}}.
 
 \revstart
 \paragraph{The table as a tablebase.}\label{sec:tablebase}
@@ -418,19 +420,20 @@ written for clarity and validated move-for-move against
 \texttt{python-chess}~\cite{pythonchess}; the production solver is implemented in
 C\texttt{++}17. \rev{The two agree on all values through $n=5$, the largest case the unaccelerated Python oracle is run on in the test suite.} The transposition
 table is a flat open-addressing array of $2^{k}$ $128$-bit words; for the
-parallel search the words are $128$-bit \texttt{std::atomic}, so a slot is updated in
-one indivisible step and is never read half-written.
+parallel search the words are $128$-bit \texttt{std::atomic}, \rev{so a slot is updated in
+one indivisible step and is never read half-written.}
 On the x86-64 target
 the compiler routes each $128$-bit atomic compare-exchange through
-\texttt{libatomic} to the \texttt{cmpxchg16b} instruction. All runs
+\texttt{libatomic} to the \texttt{cmpxchg16b} instruction. \rev{All solves}
 reported here were on a single Google Cloud \texttt{n2-highmem-32} instance
-(32 vCPUs on Intel Cascade Lake, 256\,GB of memory), \rev{otherwise idle,}
+(32 vCPUs on Intel Cascade Lake, 256\,GB of memory), \rev{otherwise idle except as noted below,}
 compiled with \texttt{clang -O3 -mcx16 -latomic}; the parallel search used all
-32 threads. \rev{The tables range from $2^{22}$ to $2^{33}$ entries.}
+32 threads, \rev{except in the solves on fewer ranks (Section~\ref{sec:small}),
+which used $24$ threads while other jobs occupied the remaining ones.} \rev{The tables range from $2^{22}$ to $2^{33}$ entries.}
 
 \section{Pruning}\label{sec:pruning}
 
-\subsection{A static test for decided races}\label{sec:race}
+\subsection{\texorpdfstring{{\protect\revcolor A static test for decided races}}{A static test for decided races}}\label{sec:race}
 
 \revstart
 The race test decides a node from the pawn placement alone, without expanding
@@ -619,8 +622,8 @@ settled without expanding it.
 \begin{figure}[t]
 \centering
 \includegraphics{diag-race.pdf}
-\caption{A position settled by Theorem~\ref{thm:race} without search, White
-to move. White's
+\caption{A position settled by Theorem~\ref{thm:race} without search, \rev{White
+to move}. White's
 passer on $b4$ is unstoppable and promotes in four of White's moves ($a=4$);
 Black's $g$-pawn needs at least five even using its double step ($c_b=5$). Since
 $a\le c_b$, White wins.}
@@ -647,21 +650,21 @@ coincide.
 \subsection{Memory and parallelism}\label{sec:mem}
 
 Two techniques trade computation for memory without affecting any value. First,
-terminal and race-decided nodes are recomputed and not stored, since their
-cost is negligible. Second, a node is stored
-only if its search created at least $T$ new interior nodes, \rev{where $T$ is
+terminal and race-decided nodes are recomputed \rev{and not stored, since their
+cost is negligible.} Second, a node is stored
+\rev{only if its search created at least $T$ new interior nodes,} \rev{where $T$ is
 the \emph{storage threshold} (\texttt{minsub}); $T=1$ stores every searched
-node.} Raising the threshold shrinks the table at the cost of more
+node.} \revstart{}Raising the threshold shrinks the table at the cost of more
 recomputation; the eight-pawn draw-rule solve uses a larger threshold so that
-its table fits in memory (Table~\ref{tab:scale}).
+its table fits in memory (Table~\ref{tab:scale}).\revend{}
 
-The search is parallelized by \rev{root splitting: the distinct positions three
+\revstart{}The search is parallelized by \rev{root splitting: the distinct positions three
 plies below the root} are collected as independent tasks and distributed over a
 thread pool, all sharing one transposition table; \rev{a final single-threaded
 search from the root then finds their values in the table.} A race between
 threads can only recompute a subtree or replace one table entry with another
 that is itself valid, so scheduling cannot change the value the search returns.
-\rev{Node counts vary slightly from run to run for the same reason.}
+\rev{Node counts vary slightly from run to run for the same reason.}\revend{}
 
 \section{Verification}\label{sec:verify}
 
@@ -761,9 +764,9 @@ The eight-pawn draw-rule game was not played.}
 \section{Results}\label{sec:results}
 
 Table~\ref{tab:results} gives the value of the $n$-versus-$n$ game under both
-rulesets. Under the loss rule, the sequence for
+rulesets. \revstart{}Under the loss rule, the sequence for
 $n=1,\dots,8$ is $B,B,B,W,B,W,W,W$: White wins for $n=6,7,8$ and for $n=4$. Under the
-draw rule the four odd games are drawn. \rev{For $n=7$, a White win under the
+draw rule the four odd games are drawn.\revend{} \rev{For $n=7$, a White win under the
 loss rule, White can force Black to run out of moves but cannot force a
 touchdown or the capture of all Black pawns.}
 
@@ -805,11 +808,12 @@ Throughout, $\tfrac12$ denotes a draw.}
 \label{tab:results}
 \end{table*}
 
-Figure~\ref{fig:grid} shows one position from optimal play in each of the eight
-games.
+\revstart{}Figure~\ref{fig:grid} shows one position from optimal play in each of the eight
+games.\revend{}
 
 \begin{figure*}[!tp]
 \centering
+\revcolor
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.0}
 \newcommand{\gl}[1]{\parbox[t]{0.235\textwidth}{\centering\footnotesize #1}}
@@ -1077,6 +1081,7 @@ advanced pawn. The four-pawn game shows this
 
 \begin{figure}[!tb]
 \centering
+\revcolor
 \includegraphics{diag-break.pdf}
 \caption{Position from the four-pawn game after
 \texttt{1.b4 a5 2.b\cx{}a5 b5 3.a\cx{}b6}\,e.p.\ \texttt{c\cx{}b6 4.a4 b5 5.a\cx{}b5 d5 6.b6},
@@ -1115,27 +1120,27 @@ $n$ & with e.p. & no e.p. & with e.p. & no e.p. \\
 8 & White & White & White & $\mathbf{\tfrac12}$ \\
 \bottomrule
 \end{tabular}
-\caption{Game value with and without en passant, under both rules. Removing en
-passant changes four values (bold): every White win under the draw rule ($n=4,6,8$,
+\caption{Game value with and without en passant, under both rules. \rev{Removing en
+passant changes four values} (bold): every White win under the draw rule ($n=4,6,8$,
 each White$\rightarrow$draw) and the seven-pawn game under the loss rule
 (White$\rightarrow$Black).}
 \label{tab:noep}
 \end{table*}
 
 \paragraph{Comparing the two rules classifies each result.} The rulesets differ
-only in whether having no move is a loss or a draw. Where the values
+only in whether having no move is a loss or a draw. \revstart{}Where the values
 agree---$n=2$ (Black), and $n=4$, $n=6$, $n=8$
 (White)---the result is reached by promotion or capture and does not depend on that
 convention. Where they differ---$n=1,3,5,7$, each decisive under the loss
 rule but drawn under the draw rule---the loss-rule winner prevails only by forcing
-the opponent to have no legal move.
+the opponent to have no legal move.\revend{}
 
 \section{A third rule: passing}\label{sec:pass}
 
 A move in a real game rarely forces a change in the pawn structure. With pieces on
 the board a player can almost always make a waiting move, and a stalemate is a draw.
-How much of the pawn game's outcome, then, is due to \emph{zugzwang}---being
-forced to move---and how much to the pawns themselves? To find out we solved a
+\revstart{}How much of the pawn game's outcome, then, is due to \emph{zugzwang}---being
+forced to move---and how much to the pawns themselves?\revend{} To find out we solved a
 third variant in which a player may, on their turn, either move a pawn or
 \emph{pass}. Two passes in a row would let the game run forever, so a pass is legal
 only when the opponent did not just pass. That restriction keeps the game a
@@ -1143,7 +1148,7 @@ finite acyclic graph: a pass cannot chain, and every pawn move still makes
 the irreversible progress of Proposition~\ref{prop:finite}. The same solver
 applies, with one extra bit of state (may the side to move pass?).
 
-The values are the same for every $n$ in the solved range:
+\revstart{}The values are the same for every $n$ in the solved range:
 %
 \begin{itemize}
   \item under the draw rule, every game is a \textbf{draw}
@@ -1151,7 +1156,7 @@ The values are the same for every $n$ in the solved range:
   \item under the loss rule, every game is a
         \textbf{first-player (White) win}
         (solved for $1\le n\le 8$).
-\end{itemize}
+\end{itemize}\revend{}
 %
 \PASSparagraph
 
@@ -1161,27 +1166,27 @@ under the draw rule, and under the loss rule the right to pass the move to the
 opponent is itself enough for the first player to win.
 \revend
 
-This connects to over-the-board play, with a caveat. When kings are present a player
+This connects to over-the-board play, with a caveat. \revstart{}When kings are present a player
 usually has a spare tempo---a king move that leaves the pawns
 untouched---and a stalemate is a draw, so of our three variants the
-draw rule with passing is the closest to a king-and-pawn ending. The
+draw rule with passing is the closest\revend{} to a king-and-pawn ending. The
 match is only partial: a pass is an unlimited waiting resource, whereas a king holds
 only finitely many spare tempi and must eventually commit; and a real king does far
 more than waste a move---it blocks the outside passer, captures and defends pawns,
 and escorts its own. The model isolates the tempo role and discards the king's
-activity. Within that idealization its verdict is that no balanced, symmetric
+activity. \revstart{}Within that idealization its verdict is that no balanced, symmetric
 structure of the kind studied here---up to \rev{seven} pawns per side---yields a forced
-breakthrough against a defender who can wait. (Asymmetric structures, such as
+breakthrough against a defender who can wait.\revend{} (Asymmetric structures, such as
 the classic majority whose breakthrough wins regardless of the move, lie outside
 this model.)
 
-The pass variant was checked the same way as the base game. Its values
+\revstart{}The pass variant was checked the same way as the base game. Its values
 match an independent memoized-negamax reference (which uses no symmetry or pruning)
 through \rev{$n=4$}, \rev{the race test is not contradicted by search on any reachable
 position of the pass variant for $n\le 5$ (Section~\ref{sec:verify}),} and the
 solver did not lose to Stockfish in a play-test of
 100 games at each size and rule (loss rule through $n=7$, draw rule through
-$n=6$; Stockfish has no pass move, which only makes it a weaker opponent).
+$n=6$; Stockfish has no pass move, which only makes it a weaker opponent).\revend{}
 
 \revstart
 \section{Discussion}\label{sec:discussion}
@@ -1248,11 +1253,11 @@ a first-player win under the loss rule, which shows that the outcomes of the bas
 
 \section*{Availability}
 
-The solver (Python reference oracle and C\texttt{++} core), the test suite, an
+\revstart{}The solver (Python reference oracle and C\texttt{++} core), the test suite, an
 engine API for playing the solved game from any position, and the
 raw result files behind every table in this paper are openly available, with build
 and reproduction instructions, at \url{https://github.com/orenlivne/pawngame}
-\cite{reprorepo}.
+\cite{reprorepo}.\revend{}
 
 \section*{Acknowledgments}
 
@@ -1273,10 +1278,10 @@ a longest defence at every move. The outcome and the length are given after
 each line.
 \revend
 
-Notation: a straight push is written as its destination square; a
+\revstart{}Notation: a straight push is written as its destination square; a
 diagonal move is a capture, written as the file of the capturing pawn, $\times$ and the destination square, with \texttt{e.p.} for en
 passant; $\ddagger$ marks the touchdown that ends the game. White's moves are
-numbered.
+numbered.\revend{}
 
 \revstart
 \subsection*{Loss rule}

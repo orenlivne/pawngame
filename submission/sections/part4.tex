@@ -3,8 +3,8 @@
 
 A move in a real game rarely forces a change in the pawn structure. With pieces on
 the board a player can almost always make a waiting move, and a stalemate is a draw.
-How much of the pawn game's outcome, then, is due to \emph{zugzwang}---being
-forced to move---and how much to the pawns themselves? To find out we solved a
+\revstart{}How much of the pawn game's outcome, then, is due to \emph{zugzwang}---being
+forced to move---and how much to the pawns themselves?\revend{} To find out we solved a
 third variant in which a player may, on their turn, either move a pawn or
 \emph{pass}. Two passes in a row would let the game run forever, so a pass is legal
 only when the opponent did not just pass. That restriction keeps the game a
@@ -12,7 +12,7 @@ finite acyclic graph: a pass cannot chain, and every pawn move still makes
 the irreversible progress of Proposition~\ref{prop:finite}. The same solver
 applies, with one extra bit of state (may the side to move pass?).
 
-The values are the same for every $n$ in the solved range:
+\revstart{}The values are the same for every $n$ in the solved range:
 %
 \begin{itemize}
   \item under the draw rule, every game is a \textbf{draw}
@@ -20,7 +20,7 @@ The values are the same for every $n$ in the solved range:
   \item under the loss rule, every game is a
         \textbf{first-player (White) win}
         (solved for $1\le n\le 8$).
-\end{itemize}
+\end{itemize}\revend{}
 %
 \PASSparagraph
 
@@ -30,27 +30,27 @@ under the draw rule, and under the loss rule the right to pass the move to the
 opponent is itself enough for the first player to win.
 \revend
 
-This connects to over-the-board play, with a caveat. When kings are present a player
+This connects to over-the-board play, with a caveat. \revstart{}When kings are present a player
 usually has a spare tempo---a king move that leaves the pawns
 untouched---and a stalemate is a draw, so of our three variants the
-draw rule with passing is the closest to a king-and-pawn ending. The
+draw rule with passing is the closest\revend{} to a king-and-pawn ending. The
 match is only partial: a pass is an unlimited waiting resource, whereas a king holds
 only finitely many spare tempi and must eventually commit; and a real king does far
 more than waste a move---it blocks the outside passer, captures and defends pawns,
 and escorts its own. The model isolates the tempo role and discards the king's
-activity. Within that idealization its verdict is that no balanced, symmetric
+activity. \revstart{}Within that idealization its verdict is that no balanced, symmetric
 structure of the kind studied here---up to \rev{seven} pawns per side---yields a forced
-breakthrough against a defender who can wait. (Asymmetric structures, such as
+breakthrough against a defender who can wait.\revend{} (Asymmetric structures, such as
 the classic majority whose breakthrough wins regardless of the move, lie outside
 this model.)
 
-The pass variant was checked the same way as the base game. Its values
+\revstart{}The pass variant was checked the same way as the base game. Its values
 match an independent memoized-negamax reference (which uses no symmetry or pruning)
 through \rev{$n=4$}, \rev{the race test is not contradicted by search on any reachable
 position of the pass variant for $n\le 5$ (Section~\ref{sec:verify}),} and the
 solver did not lose to Stockfish in a play-test of
 100 games at each size and rule (loss rule through $n=7$, draw rule through
-$n=6$; Stockfish has no pass move, which only makes it a weaker opponent).
+$n=6$; Stockfish has no pass move, which only makes it a weaker opponent).\revend{}
 
 \revstart
 \section{Discussion}\label{sec:discussion}
@@ -117,11 +117,11 @@ a first-player win under the loss rule, which shows that the outcomes of the bas
 
 \section*{Availability}
 
-The solver (Python reference oracle and C\texttt{++} core), the test suite, an
+\revstart{}The solver (Python reference oracle and C\texttt{++} core), the test suite, an
 engine API for playing the solved game from any position, and the
 raw result files behind every table in this paper are openly available, with build
 and reproduction instructions, at \url{https://github.com/orenlivne/pawngame}
-\cite{reprorepo}.
+\cite{reprorepo}.\revend{}
 
 \section*{Acknowledgments}
 

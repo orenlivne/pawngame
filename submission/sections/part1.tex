@@ -45,9 +45,9 @@
 \title{Exact Solution of the Pawn Game for up to Eight Pawns per Side}
 
 \author{Oren Livne\affilnum{1}}
-\affiliation{\affilnum{1}Pine Birch Analytics, LLC, Penn Valley, PA, USA}
-\corrauth{Oren Livne, Pine Birch Analytics, LLC, 528 Sprague Rd, Penn Valley, PA
-19072-1235, USA. ORCID iD: 0000-0001-6700-483X.}
+\affiliation{\affilnum{1}Pine Birch Analytics, LLC, \rev{Penn Valley}, PA, USA}
+\corrauth{Oren Livne, Pine Birch Analytics, LLC, \rev{528 Sprague Rd, Penn Valley, PA
+19072-1235}, USA. ORCID iD: 0000-0001-6700-483X.}
 \email{oren.livne@gmail.com}
 
 \begin{abstract}
@@ -58,7 +58,7 @@ who has no legal move: a loss, or a draw as in chess. Under the loss rule there
 are no draws; White wins for $n=4,6,7,8$ and Black for $n=1,2,3,5$. Under the
 draw rule White wins for $n=4,6,8$, Black for $n=2$, and the odd cases are
 drawn; the eight-pawn value agrees with an earlier unpublished computation. We
-give the value of every first move, lines of longest resistance, and the effect
+give the value of every first move, longest-resistance lines for $n\le7$, and the effect
 of removing en passant, which changes four of the sixteen values. The eight-pawn
 game has an estimated \ABSstate{} reachable positions. The solver is an alpha--beta
 search with symmetry reduction and a static test for decided pawn races. The test is proved correct and checked exhaustively for
@@ -224,10 +224,12 @@ A player wins by (a) advancing a pawn to the opponent's back rank
 opponent with no legal move. Rule~(c) is where the two rulesets diverge:
 
 \begin{itemize}
+  \revstart{}
   \item \textbf{loss rule}: a player with no legal move loses
   \rev{\cite{chevannes2013,pawngame}};
   \item \textbf{draw rule}: a player with no legal move draws, as in a chess
   stalemate \rev{\cite{liedes2016}}.
+\revend{}
 \end{itemize}
 
 \rev{Other conventions exist. In the rules given by Chess Corner
@@ -281,5 +283,5 @@ information is determined.
 \end{proof}
 
 Proposition~\ref{prop:finite} bounds the search depth and guarantees that
-memoized negamax terminates; Corollary~\ref{cor:nodraw} reduces the loss-rule
+memoized negamax terminates; Corollary~\ref{cor:nodraw} \rev{reduces the loss-rule}
 search to a two-valued computation.

@@ -23,7 +23,7 @@ far the moved pawn has advanced.}
 \paragraph{Terminals.} A node returns without search when the side to move has no
 pawn (loss), the opponent has no pawn (win), a touchdown move exists (win), or no
 legal move exists (loss or draw by ruleset). These are the only rules the value
-depends on; everything else comes from the accelerations of Section~\ref{sec:pruning}.
+depends on; everything else comes from the \rev{accelerations of Section~\ref{sec:pruning}}.
 
 \revstart
 \paragraph{The table as a tablebase.}\label{sec:tablebase}
@@ -47,19 +47,20 @@ written for clarity and validated move-for-move against
 \texttt{python-chess}~\cite{pythonchess}; the production solver is implemented in
 C\texttt{++}17. \rev{The two agree on all values through $n=5$, the largest case the unaccelerated Python oracle is run on in the test suite.} The transposition
 table is a flat open-addressing array of $2^{k}$ $128$-bit words; for the
-parallel search the words are $128$-bit \texttt{std::atomic}, so a slot is updated in
-one indivisible step and is never read half-written.
+parallel search the words are $128$-bit \texttt{std::atomic}, \rev{so a slot is updated in
+one indivisible step and is never read half-written.}
 On the x86-64 target
 the compiler routes each $128$-bit atomic compare-exchange through
-\texttt{libatomic} to the \texttt{cmpxchg16b} instruction. All runs
+\texttt{libatomic} to the \texttt{cmpxchg16b} instruction. \rev{All solves}
 reported here were on a single Google Cloud \texttt{n2-highmem-32} instance
-(32 vCPUs on Intel Cascade Lake, 256\,GB of memory), \rev{otherwise idle,}
+(32 vCPUs on Intel Cascade Lake, 256\,GB of memory), \rev{otherwise idle except as noted below,}
 compiled with \texttt{clang -O3 -mcx16 -latomic}; the parallel search used all
-32 threads. \rev{The tables range from $2^{22}$ to $2^{33}$ entries.}
+32 threads, \rev{except in the solves on fewer ranks (Section~\ref{sec:small}),
+which used $24$ threads while other jobs occupied the remaining ones.} \rev{The tables range from $2^{22}$ to $2^{33}$ entries.}
 
 \section{Pruning}\label{sec:pruning}
 
-\subsection{A static test for decided races}\label{sec:race}
+\subsection{\texorpdfstring{{\protect\revcolor A static test for decided races}}{A static test for decided races}}\label{sec:race}
 
 \revstart
 The race test decides a node from the pawn placement alone, without expanding
@@ -248,8 +249,8 @@ settled without expanding it.
 \begin{figure}[t]
 \centering
 \includegraphics{diag-race.pdf}
-\caption{A position settled by Theorem~\ref{thm:race} without search, White
-to move. White's
+\caption{A position settled by Theorem~\ref{thm:race} without search, \rev{White
+to move}. White's
 passer on $b4$ is unstoppable and promotes in four of White's moves ($a=4$);
 Black's $g$-pawn needs at least five even using its double step ($c_b=5$). Since
 $a\le c_b$, White wins.}
@@ -276,21 +277,21 @@ coincide.
 \subsection{Memory and parallelism}\label{sec:mem}
 
 Two techniques trade computation for memory without affecting any value. First,
-terminal and race-decided nodes are recomputed and not stored, since their
-cost is negligible. Second, a node is stored
-only if its search created at least $T$ new interior nodes, \rev{where $T$ is
+terminal and race-decided nodes are recomputed \rev{and not stored, since their
+cost is negligible.} Second, a node is stored
+\rev{only if its search created at least $T$ new interior nodes,} \rev{where $T$ is
 the \emph{storage threshold} (\texttt{minsub}); $T=1$ stores every searched
-node.} Raising the threshold shrinks the table at the cost of more
+node.} \revstart{}Raising the threshold shrinks the table at the cost of more
 recomputation; the eight-pawn draw-rule solve uses a larger threshold so that
-its table fits in memory (Table~\ref{tab:scale}).
+its table fits in memory (Table~\ref{tab:scale}).\revend{}
 
-The search is parallelized by \rev{root splitting: the distinct positions three
+\revstart{}The search is parallelized by \rev{root splitting: the distinct positions three
 plies below the root} are collected as independent tasks and distributed over a
 thread pool, all sharing one transposition table; \rev{a final single-threaded
 search from the root then finds their values in the table.} A race between
 threads can only recompute a subtree or replace one table entry with another
 that is itself valid, so scheduling cannot change the value the search returns.
-\rev{Node counts vary slightly from run to run for the same reason.}
+\rev{Node counts vary slightly from run to run for the same reason.}\revend{}
 
 \section{Verification}\label{sec:verify}
 
