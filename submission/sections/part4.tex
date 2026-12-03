@@ -1,0 +1,130 @@
+
+\section{A third rule: passing}\label{sec:pass}
+
+A move in a real game rarely forces a change in the pawn structure. With pieces on
+the board a player can almost always make a waiting move, and a stalemate is a draw.
+How much of the pawn game's outcome, then, is due to \emph{zugzwang}---being
+forced to move---and how much to the pawns themselves? To find out we solved a
+third variant in which a player may, on their turn, either move a pawn or
+\emph{pass}. Two passes in a row would let the game run forever, so a pass is legal
+only when the opponent did not just pass. That restriction keeps the game a
+finite acyclic graph: a pass cannot chain, and every pawn move still makes
+the irreversible progress of Proposition~\ref{prop:finite}. The same solver
+applies, with one extra bit of state (may the side to move pass?).
+
+The values are the same for every $n$ in the solved range:
+%
+\begin{itemize}
+  \item under the draw rule, every game is a \textbf{draw}
+        (solved for $1\le n\le 7$);
+  \item under the loss rule, every game is a
+        \textbf{first-player (White) win}
+        (solved for $1\le n\le 8$).
+\end{itemize}
+%
+\PASSparagraph
+
+\revstart
+For $n\le7$ the outcomes of the base game therefore depend on the defender being obliged to move: with a waiting move available the defender holds the draw
+under the draw rule, and under the loss rule the right to pass the move to the
+opponent is itself enough for the first player to win.
+\revend
+
+This connects to over-the-board play, with a caveat. When kings are present a player
+usually has a spare tempo---a king move that leaves the pawns
+untouched---and a stalemate is a draw, so of our three variants the
+draw rule with passing is the closest to a king-and-pawn ending. The
+match is only partial: a pass is an unlimited waiting resource, whereas a king holds
+only finitely many spare tempi and must eventually commit; and a real king does far
+more than waste a move---it blocks the outside passer, captures and defends pawns,
+and escorts its own. The model isolates the tempo role and discards the king's
+activity. Within that idealization its verdict is that no balanced, symmetric
+structure of the kind studied here---up to \rev{seven} pawns per side---yields a forced
+breakthrough against a defender who can wait. (Asymmetric structures, such as
+the classic majority whose breakthrough wins regardless of the move, lie outside
+this model.)
+
+The pass variant was checked the same way as the base game. Its values
+match an independent memoized-negamax reference (which uses no symmetry or pruning)
+through \rev{$n=4$}, \rev{the race test is not contradicted by search on any reachable
+position of the pass variant for $n\le 5$ (Section~\ref{sec:verify}),} and the
+solver did not lose to Stockfish in a play-test of
+100 games at each size and rule (loss rule through $n=7$, draw rule through
+$n=6$; Stockfish has no pass move, which only makes it a weaker opponent).
+
+\revstart
+\section{Discussion}\label{sec:discussion}
+
+\paragraph{Patterns in $n$.} Under the draw rule every odd $n$ is a draw and
+every even $n$ is a White win except $n=2$. Under the loss rule White wins for
+$n=4$ and for $n=6,7,8$. We have no proof that either pattern continues, and
+with data only through $n=8$ any statement about $n\ge 9$ would be speculation.
+In the pass variant the values are constant in $n$ over the solved range, which
+makes a uniform continuation the natural conjecture.
+
+\paragraph{More than eight pawns.} The game with $n>8$ pawns per side needs a
+board with $n$ files. We did not attempt it due to size, but the method extends
+in principle. A position of the nine-pawn game
+on a $9\times 8$ board needs $2\times 54$ bits for the pawns, which with the
+side to move, the en-passant code and the value bits still fits in the
+$128$-bit table word; ten pawns need $2\times 60$ bits and a wider entry. Each added pawn multiplied the number of stored positions by
+about \GROWTH{} (Table~\ref{tab:scale}). At that rate a nine-pawn loss-rule
+table at the same threshold would hold about \NINEstates{} entries
+(\NINEbytes), and the draw-rule table several times more. This is beyond the
+256\,GB of the machine used here but not out of reach of a larger server
+or of a search that keeps part of its table on disk; ten pawns would need
+another factor of \GROWTH{}.
+
+\paragraph{Separated starting positions.} In starting positions in which the
+pawns are split into separated groups of files, the theory of Elkies
+\citeyear{elkies1996,elkies2002} might be used to evaluate positions without
+searching them. That theory evaluates a sum of independent
+components under the convention that a player without a move loses, which is
+our loss rule. A pawn-game position is such a sum only if two conditions hold:
+the groups cannot interact, which the reachable sets of
+Definition~\ref{def:reach} can certify, and no group contains a pawn that can
+break through, since a touchdown ends the whole game whatever the other groups
+contain. From the starting positions solved here the pawns form one group, and
+the conditions can hold only after exchanges have split the pawns into groups
+that are also blocked. We expect such positions to arise late in a line, where
+the remaining search is small and the race test already decides many of them,
+and therefore expect little gain from the theory for the games solved in this
+paper. In a starting position with
+separated groups the conditions can hold from the first move, and the values
+of the components would then replace a search of their product. This requires
+the combinatorial-game value of each component, which carries more information
+than its win, draw or loss value, and we have not implemented it.
+
+\paragraph{Longest game.} Proposition~\ref{prop:finite} bounds a game by
+$10n+1$ plies, and enumeration gives the exact maximum for $n\le 6$
+(Table~\ref{tab:complexity}). For $n=7$ and $n=8$ the exact maximum is open;
+it lies between $61$ and $71$ plies for $n=7$ and between $65$ and $81$ for
+$n=8$.
+\revend
+
+\section{Conclusion}
+
+\revstart
+The pawn game is solved for up to eight pawns per side under the loss rule and
+the draw rule. The eight-pawn game is a first-player win under both, by the
+moves $b4$ and $c4$ and their mirror images, and every other first move
+loses. The solution was obtained by forward search on one 32-core machine; the static race
+test (under the loss rule) and symmetry reduction each reduce the work about
+threefold, and the storage threshold trades recomputation for memory; the eight-pawn draw-rule solve used a larger threshold so that its table would fit. Allowing a
+player to pass turns every solved game into a draw under the draw rule and into
+a first-player win under the loss rule, which shows that the outcomes of the base game for $n\le7$ depend on the obligation to move.
+\revend
+
+\section*{Availability}
+
+The solver (Python reference oracle and C\texttt{++} core), the test suite, an
+engine API for playing the solved game from any position, and the
+raw result files behind every table in this paper are openly available, with build
+and reproduction instructions, at \url{https://github.com/orenlivne/pawngame}
+\cite{reprorepo}.
+
+\section*{Acknowledgments}
+
+I am grateful to FIDE Master Carl Boor for introducing me to the pawn game and for
+valuable correspondence, including the questions that prompted the pass variant of
+Section~\ref{sec:pass}. \rev{I thank the anonymous reviewers for their comments.}

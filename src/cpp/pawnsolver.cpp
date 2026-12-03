@@ -127,11 +127,29 @@ static int min_promo_lb(u64 pawns, int color) {
     while (pawns) { int sq = __builtin_ctzll(pawns); pawns &= pawns - 1; int s = steps_lb(sq, color); if (s < best) best = s; }
     return best;
 }
-static int min_unstoppable(u64 pawns, u64 enemy, int color, u64 occ) {
+// Over-approximation of every square an `enemy` pawn can ever occupy while the
+// pawns in `own` never move, except for one that only advances along its file:
+// forward steps onto squares not held by `own`, diagonal steps only by capturing
+// a pawn of `own`; `seed_extra` is the en-passant target when the enemy is to
+// move.  (The test used before the revision looked only at enemy pawns already on
+// the three files ahead and missed pawns that enter them by capturing.)
+static const u64 FILE_A = 0x0101010101010101ULL, FILE_H = 0x8080808080808080ULL;
+static inline u64 enemy_reach(u64 enemy, u64 own, int enemy_color, u64 seed_extra) {
+    u64 R = enemy | seed_extra;
+    for (;;) {
+        u64 push, cap;
+        if (enemy_color == BLACK) { push = R >> 8; cap = ((R >> 9) & ~FILE_H) | ((R >> 7) & ~FILE_A); }
+        else                      { push = R << 8; cap = ((R << 9) & ~FILE_A) | ((R << 7) & ~FILE_H); }
+        u64 N = R | (push & ~own) | (cap & own);
+        if (N == R) return R;
+        R = N;
+    }
+}
+static int min_unstoppable(u64 pawns, u64 danger, int color, u64 occ) {
     int best = INF_STEPS;
     while (pawns) {
         int sq = __builtin_ctzll(pawns); pawns &= pawns - 1;
-        if (g_obstacle[color][sq] & enemy) continue;
+        if (g_obstacle[color][sq] & danger) continue;
         int rank = sq >> 3, dist;
         if (color == WHITE) { dist = 7 - rank; if (rank == 1 && !(occ & (1ULL << (sq + 8))) && !(occ & (1ULL << (sq + 16)))) dist -= 1; }
         else                { dist = rank;     if (rank == 6 && !(occ & (1ULL << (sq - 8))) && !(occ & (1ULL << (sq - 16)))) dist -= 1; }
@@ -142,8 +160,9 @@ static int min_unstoppable(u64 pawns, u64 enemy, int color, u64 occ) {
 static int race_value(const Board& b) {
     u64 me = my_pawns(b), opp = opp_pawns(b), occ = b.wp | b.bp;
     int my_color = b.turn, opp_color = (b.turn == WHITE) ? BLACK : WHITE;
-    if (min_unstoppable(me, opp, my_color, occ) <= min_promo_lb(opp, opp_color)) return 1;
-    if (min_unstoppable(opp, me, opp_color, occ) < min_promo_lb(me, my_color)) return -1;
+    if (min_unstoppable(me, enemy_reach(opp, me, opp_color, 0), my_color, occ) <= min_promo_lb(opp, opp_color)) return 1;
+    u64 seed = b.ep >= 0 ? (1ULL << b.ep) : 0;
+    if (min_unstoppable(opp, enemy_reach(me, opp, my_color, seed), opp_color, occ) < min_promo_lb(me, my_color)) return -1;
     return NONE;
 }
 

@@ -1,0 +1,8 @@
+BUILD_OK
+machine: 32 vCPU, 251 GB, Intel(R) Xeon(R) CPU @ 2.80GHz
+CPU @ 2.0GHz
+started: Sun Nov 29 02:18:51 UTC 2026
+Debian clang version 14.0.6
+stockfish: Stockfish 15.1 by the Stockfish developers (see AUTHORS file)
+python-chess 1.11.2
+counterexample (Black to move) value: 1

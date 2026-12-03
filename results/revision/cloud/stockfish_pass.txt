@@ -1,0 +1,13 @@
+1 loss pass W theory=+1  W=100 D=0 L=0
+2 loss pass W theory=+1  W=100 D=0 L=0
+3 loss pass W theory=+1  W=100 D=0 L=0
+4 loss pass W theory=+1  W=100 D=0 L=0
+5 loss pass W theory=+1  W=100 D=0 L=0
+6 loss pass W theory=+1  W=100 D=0 L=0
+7 loss pass W theory=+1  W=100 D=0 L=0
+1 draw pass W theory=+0  W=0 D=100 L=0
+2 draw pass W theory=+0  W=42 D=58 L=0
+3 draw pass W theory=+0  W=77 D=23 L=0
+4 draw pass W theory=+0  W=78 D=22 L=0
+5 draw pass W theory=+0  W=93 D=7 L=0
+6 draw pass W theory=+0  W=95 D=5 L=0

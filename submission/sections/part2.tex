@@ -1,0 +1,353 @@
+
+\section{The solver}\label{sec:solver}
+
+\paragraph{Representation.} A position is two $64$-bit pawn bitboards, the side to
+move, and the en-passant target (or none). Non-terminal positions keep pawns on
+ranks $2$--$7$, so each bitboard uses $48$ bits; the transposition key packs the
+two $48$-bit masks, the side to move ($1$ bit), and a $5$-bit en-passant code
+into $102$ bits. The remaining bits of a $128$-bit word carry a $2$-bit value and
+a $2$-bit bound flag, so a table entry is a single $128$-bit integer with no
+separate key.
+
+\paragraph{Search.} We run fail-soft negamax alpha--beta
+\rev{\cite{knuth1975,fishburn1983}}. Values lie in $\{-1,0,+1\}$. \rev{The root
+is searched with the full window, $\alpha<-1$ and $\beta>+1$, so the value
+returned is exact; interior nodes inherit narrower windows in the usual way, and
+the search of a node stops as soon as a move of value $+1$ is found.}
+The transposition table is open-addressing with linear probing; each entry
+records whether its value is exact or a lower/upper bound. \rev{Entries are
+never evicted: the table is sized for the whole search, and a run stops with an
+error if it fills beyond $90\%$. Moves are ordered captures first, then by how
+far the moved pawn has advanced.}
+
+\paragraph{Terminals.} A node returns without search when the side to move has no
+pawn (loss), the opponent has no pawn (win), a touchdown move exists (win), or no
+legal move exists (loss or draw by ruleset). These are the only rules the value
+depends on; everything else comes from the accelerations of Section~\ref{sec:pruning}.
+
+\revstart
+\paragraph{The table as a tablebase.}\label{sec:tablebase}
+We use the word \emph{tablebase} for what the search leaves in memory, which
+differs from a chess endgame tablebase. The transposition table holds an entry
+for each searched position whose search created at least $T$ new interior nodes, the storage threshold of Section~\ref{sec:mem}; terminal positions, positions decided by the race test,
+and positions with small subtrees are not stored. The table is kept in memory
+for the lifetime of the process and is not written to disk. To play from an
+arbitrary position, the program searches each successor with the full window;
+positions stored during the solve are answered from the table, and anything else
+is searched on demand and added. The ``states'' columns of
+Tables~\ref{tab:stockfish} and~\ref{tab:scale} give the number of entries after
+the root search, and the ``size'' column of Table~\ref{tab:scale} gives that
+number times $16$ bytes. All sizes refer to one table
+per solve; there are no separate files.
+\revend
+
+\paragraph{Implementation and hardware.} The solver exists in two languages. A
+Python reference implementation (the oracle of Section~\ref{sec:verify}) is
+written for clarity and validated move-for-move against
+\texttt{python-chess}~\cite{pythonchess}; the production solver is implemented in
+C\texttt{++}17. \rev{The two agree on all values through $n=5$, the largest case the unaccelerated Python oracle is run on in the test suite.} The transposition
+table is a flat open-addressing array of $2^{k}$ $128$-bit words; for the
+parallel search the words are $128$-bit \texttt{std::atomic}, so a slot is updated in
+one indivisible step and is never read half-written.
+On the x86-64 target
+the compiler routes each $128$-bit atomic compare-exchange through
+\texttt{libatomic} to the \texttt{cmpxchg16b} instruction. All runs
+reported here were on a single Google Cloud \texttt{n2-highmem-32} instance
+(32 vCPUs on Intel Cascade Lake, 256\,GB of memory), \rev{otherwise idle,}
+compiled with \texttt{clang -O3 -mcx16 -latomic}; the parallel search used all
+32 threads. \rev{The tables range from $2^{22}$ to $2^{33}$ entries.}
+
+\section{Pruning}\label{sec:pruning}
+
+\subsection{A static test for decided races}\label{sec:race}
+
+\revstart
+The race test decides a node from the pawn placement alone, without expanding
+it. It rests on the following notion. Fix a position and one side, the
+\emph{owner}; the other side is the \emph{enemy}. \emph{Ahead} means toward the
+owner's promotion rank.
+
+\begin{definition}[Reachable squares]\label{def:reach}
+Let $O$ be the set of squares occupied by the owner's pawns. The enemy's
+\emph{reachable set} $R$ is the smallest set of squares that contains the
+squares of the enemy pawns and is closed under two steps taken in the enemy's
+direction of travel: a straight step to a square not in $O$, and a diagonal step
+to a square in $O$. If the enemy is to move and may capture en passant, the
+target square of that capture is also placed in $R$.
+\end{definition}
+
+\begin{definition}[Unstoppable passer]\label{def:passer}
+The \emph{front zone} $Z(P)$ of a pawn $P$ consists of the squares ahead of $P$
+on its own file and on the adjacent files. $P$ is an \emph{unstoppable passer}
+if no owner's pawn stands ahead of it on its file and $R\cap Z(P)=\emptyset$. Its
+\emph{distance} $d(P)$ is the number of ranks to its promotion rank, less one if
+$P$ stands on its starting rank with the two squares ahead of it empty.
+\end{definition}
+
+The reachable set over-estimates where enemy pawns can go if the owner leaves
+all pawns other than $P$ where they are: an enemy pawn then changes file only
+by capturing one of those pawns. The weaker condition that no enemy pawn
+\emph{currently} stands in $Z(P)$ is not sufficient, because an enemy pawn
+outside the zone can enter it by a capture. In Figure~\ref{fig:chain} White's
+$a$-pawn has no Black pawn on the $a$- or $b$-file, yet after $1\ldots c\cx{}b6$
+the Black pawn attacks $a5$, and Black wins by $2.a5\ b\cx{}a5$.
+Definition~\ref{def:reach} accounts for this: $b6\in O$, so the diagonal step
+$c7\to b6$ puts $b6$, and then $b5$, into $R$, and $b5\in Z(a4)$.
+
+\begin{figure}[t]
+\centering
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{cc}
+\includegraphics[width=0.46\columnwidth]{diag-chain.pdf} &
+\includegraphics[width=0.46\columnwidth]{diag-chain-b.pdf} \\
+(a) & (b)
+\end{tabular}
+\caption{The sets of Definitions~\ref{def:reach} and~\ref{def:passer} for
+$P$ the White pawn on $a4$, Black to move. Shaded: the front zone $Z(P)$.
+Framed: the squares of White's pawns, the set $O$. Dots: the empty squares of
+Black's reachable set $R$, which also contains $c7$ and, in (a), $b6$ and $a4$,
+in (b), $b3$.
+(a) No Black pawn stands on the $a$- or $b$-file, but the capture $c7\cx{}b6$
+(arrow) brings $b6$ and $b5$ into $R$, and both lie in $Z(P)$. $P$ is not an
+unstoppable passer: $1\ldots c\cx{}b6\ 2.a5\ b\cx{}a5$, and Black has captured
+White's last pawn. (b) White's second pawn stands on $b3$ instead. The capture
+$c4\cx{}b3$ (arrow) brings $b3$ into $R$, but only behind $P$; $R$ and $Z(P)$
+are disjoint, $P$ is an unstoppable passer, and Black loses.}
+\label{fig:chain}
+\end{figure}
+
+\begin{lemma}\label{lem:passer}
+Let $P$ be an unstoppable passer of the owner with distance $d$. Suppose that
+the owner is to move, or that the enemy is to move and has no en-passant
+capture. Let the owner advance $P$ at each of its turns, by two squares at the
+first turn if $P$ is on its starting rank with two empty squares ahead. Then,
+until the game ends,
+no enemy pawn occupies a square of $Z(P)$ and $P$ is neither captured nor
+blocked; unless the game has ended earlier, $P$ reaches its promotion rank at
+the owner's $d$-th move.
+\end{lemma}
+
+\begin{proof}
+Let $s$ be the initial square of $P$ and $Z=Z(P)$ its initial front zone; the
+front zone of $P$ at any later time is contained in $Z$. We show by induction
+on the enemy's moves that every enemy pawn stands on a square of $R$. This holds
+initially. The owner's pawns other than $P$ do not move, so they stand on their
+initial squares, and the only double step of the owner is the first move of
+$P$, if it is a double step. Suppose the claim holds before an enemy move from
+$x\in R$ to $y$. Since $R\cap Z=\emptyset$, we have $x\notin Z$.
+
+If the move is a straight step of one square, then $y\in R$ unless $y\in O$. A
+square of $O$ is empty only if it is $s$ or its pawn was captured. The square
+$s$ can be entered by a straight step only from the square ahead of $s$, which
+lies in $Z$; this contradicts $x\notin Z$. An owner's pawn other than $P$ never
+makes a double step, so it cannot be captured en passant; it is captured by a
+diagonal step onto its square, which by the induction hypothesis was made from a
+square of $R$, and so $y\in R$. A double step passes over an empty intermediate square; the argument above,
+applied first to that square and then to the landing square, shows that both
+lie in $R$.
+
+If the move captures an owner's pawn other than $P$, then $y\in O$ and $y\in R$.
+A capture of $P$, including a capture en passant after its double step, is made
+by a pawn standing on an adjacent file ahead of $s$, that is, on a square of
+$Z$, which contradicts $x\notin Z$. No other en-passant capture is available to
+the enemy: at its first move by hypothesis, and later because only $P$ makes a
+double step.
+
+Hence no enemy pawn enters $Z$. The squares ahead of $P$ on its file lie in $Z$
+and hold no owner's pawn, so $P$ is never blocked; it is captured only from
+$Z$, so it is never captured. $P$ therefore advances at every turn of the owner
+and promotes at the owner's $d$-th move.
+\end{proof}
+
+Write $a$ (resp.\ $b$) for the least distance over the unstoppable passers of
+the side to move (resp.\ the opponent), or $\infty$ if there are none. Write
+$c_w$ (resp.\ $c_b$) for the least number of moves in which any pawn of the
+side to move (resp.\ the opponent) could reach its promotion rank if all
+obstacles were ignored, a lower bound on how soon that side can promote.
+Plies are counted from the current position, so the side to move plays at
+plies $1,3,\dots$ and the opponent at plies $2,4,\dots$.
+
+\begin{theorem}[Loss rule]\label{thm:race}
+Under the loss rule, in a position in which both sides have pawns: if
+$a\le c_b$ the side to move wins; if $b<c_w$ it loses.
+\end{theorem}
+
+\begin{proof}
+Suppose $a\le c_b$ and let the side to move advance an unstoppable passer of
+distance $a$ at every turn. By Lemma~\ref{lem:passer} it always has a legal
+move and always has a pawn, so the opponent can win only by a touchdown. That
+needs at least $c_b$ moves of the opponent, the last at ply $2c_b\ge 2a$ or
+later, whereas the passer promotes at ply $2a-1$. If the game ends before ply
+$2a-1$, it ends because the opponent has no pawn or no legal move, and under
+the loss rule the side to move wins. The case $b<c_w$ is the same with the
+roles exchanged: the opponent promotes at ply $2b$ at the latest, and the side
+to move needs at least $c_w$ moves, the last at ply $2c_w-1>2b$.
+
+The lemma does not cover the second case when the side to move has an
+en-passant capture. The capturing pawn then stands three moves from its
+promotion rank, so $c_w\le3$ and $b\le2$: the opponent's passer $P$ stands on
+the sixth or seventh rank counted from the opponent's side. Before it promotes,
+it can be blocked or captured only by a pawn of the side to move standing on
+the seventh rank counted from the opponent's side, which is the starting rank
+of the side to move, on the file of $P$ or an adjacent one; such a square lies
+in $Z(P)$. A pawn never returns to its starting rank, so such a pawn has stood
+on that square from the start. Every
+enemy pawn stands in $R$ at the start, and $R$ is disjoint from $Z(P)$. Hence
+$P$ promotes at ply $2b$ in this case as well.
+\end{proof}
+
+The two conditions cannot hold together, since $a\le c_b\le b$ and $b<c_w\le a$
+are contradictory.
+
+\begin{corollary}[Draw rule]\label{cor:racebounds}
+Under the draw rule, in a position in which both sides have pawns: if
+$a\le c_b$ then the value is $\ge 0$; if $b<c_w$ then the
+value is $\le 0$.
+\end{corollary}
+
+\begin{proof}
+In the proof of Theorem~\ref{thm:race} the loss rule is used only where the
+side without the passer has no legal move before the passer promotes. Under the
+draw rule that game is drawn and not won, so the side with the passer still
+cannot lose.
+\end{proof}
+
+\paragraph{Remarks.}
+(1) A simpler sufficient condition is that no enemy
+pawn stands in the \emph{triangle} in front of $P$: the squares at least
+$\max(1,k)$ ranks ahead of $P$ on the files at distance $k$ from its file. An
+enemy pawn outside the triangle needs more captures to reach $Z(P)$ than it has
+ranks available, so $R\cap Z(P)=\emptyset$ follows. The triangle test therefore decides no position that the test of
+Definition~\ref{def:passer} does not; it ignores whether the owner has pawns
+that can be captured, and in our runs it decides fewer positions
+(Section~\ref{sec:ablation}).
+(2) The program does not test for an owner's pawn ahead of $P$ on its file. If
+there is one, the foremost pawn on that file also has an empty front zone and a
+smaller distance, so the minimum $a$ is unchanged.
+(3) The proofs use only that the owner advances $P$ at each of its turns. A
+pass by the other side only delays that side's own pawns, so the lemma and the
+theorem hold in the pass variant of Section~\ref{sec:pass}.
+(4) The proofs do not use the en-passant target in Definition~\ref{def:reach}.
+The program includes it; this enlarges $R$ and can only make the test decide
+fewer positions.
+\revend
+
+Under the loss rule, Theorem~\ref{thm:race} yields exact leaves. Under the draw
+rule, Corollary~\ref{cor:racebounds} yields one-sided bounds around $0$, injected
+into the search as window tightening: a lower bound of $0$ raises $\alpha$ and
+cuts when $0\ge\beta$; an upper bound of $0$ lowers $\beta$ and cuts when
+$0\le\alpha$. This is where the two rulesets differ in difficulty: under the loss
+rule a decided race removes a subtree; under the draw rule the subtree is only
+narrowed.
+
+Figure~\ref{fig:race} shows a decided race. White's $b$-pawn is an unstoppable
+passer four moves from promotion; Black has no passer and needs at least five
+moves to promote anything. By Theorem~\ref{thm:race} White wins, and the node is
+settled without expanding it.
+
+\begin{figure}[t]
+\centering
+\includegraphics{diag-race.pdf}
+\caption{A position settled by Theorem~\ref{thm:race} without search, White
+to move. White's
+passer on $b4$ is unstoppable and promotes in four of White's moves ($a=4$);
+Black's $g$-pawn needs at least five even using its double step ($c_b=5$). Since
+$a\le c_b$, White wins.}
+\label{fig:race}
+\end{figure}
+
+\subsection{Symmetry}\label{sec:sym}
+
+\revstart
+The rules are invariant under mirroring the files and under exchanging the
+colours together with reversing the ranks. Because the pawns stay on the $n$
+starting files (Section~\ref{sec:game}), the useful file mirror is the one that
+maps this strip of $n$ files onto itself; the two operations then generate a
+group of order four acting on the positions of the $n$-pawn game. Each position
+is stored under a canonical key, the smallest of the packed $102$-bit keys of
+its up to four images when these are compared as unsigned integers.
+
+The mirror of the whole board ($a\leftrightarrow h$) is also a symmetry of the
+rules, but for $n<8$ it maps a left-justified position onto files that are
+never occupied, so it identifies no two reachable positions. The strip mirror roughly halves the table for $n=6$ and $n=7$ (Table~\ref{tab:ablation}); for $n=8$ the two mirrors
+coincide.
+\revend
+
+\subsection{Memory and parallelism}\label{sec:mem}
+
+Two techniques trade computation for memory without affecting any value. First,
+terminal and race-decided nodes are recomputed and not stored, since their
+cost is negligible. Second, a node is stored
+only if its search created at least $T$ new interior nodes, \rev{where $T$ is
+the \emph{storage threshold} (\texttt{minsub}); $T=1$ stores every searched
+node.} Raising the threshold shrinks the table at the cost of more
+recomputation; the eight-pawn draw-rule solve uses a larger threshold so that
+its table fits in memory (Table~\ref{tab:scale}).
+
+The search is parallelized by \rev{root splitting: the distinct positions three
+plies below the root} are collected as independent tasks and distributed over a
+thread pool, all sharing one transposition table; \rev{a final single-threaded
+search from the root then finds their values in the table.} A race between
+threads can only recompute a subtree or replace one table entry with another
+that is itself valid, so scheduling cannot change the value the search returns.
+\rev{Node counts vary slightly from run to run for the same reason.}
+
+\section{Verification}\label{sec:verify}
+
+\revstart
+Correctness rests on the following checks.
+
+\begin{enumerate}
+  \item \textbf{Move generation.} The bitboard move generator is tested against
+  \texttt{python-chess} by randomized comparison: pawns are placed at random on
+  ranks 2--7 and random games are played out from them, and at every position
+  the two generators must return the same set of legal pawn moves. The test
+  covers single and double steps, captures, en passant and touchdowns.
+  \item \textbf{Race test, exhaustively.} For $n\le\ABSracecheckN$ we visit
+  every position reachable from the start and, wherever the race test gives a
+  verdict, compare it with the value found by search without the test. For
+  $n=5$ this is \num{12727660} non-terminal positions up to symmetry under each rule, of
+  which the test decides $47\%$; \RCsix{} The test of Section~\ref{sec:race} and the triangle test are never contradicted: for
+  $n\le\ABSracecheckN$ in the base game, and for $n\le5$ without en passant and
+  with passing. The weaker condition that no enemy
+  pawn currently stands in $Z(P)$ is contradicted on $2$ reachable positions
+  for $n=4$, on $18$ for $n=5$ and on $484$ for $n=6$ under the loss rule,
+  all of the kind shown in Figure~\ref{fig:chain}(a). As a further
+  check that does not depend on reachability, the verdicts were compared with
+  search on \RCfuzzN{} random positions with up to \RCfuzzK{} pawns per side
+  on all eight files, again without a contradiction.
+  \item \textbf{Solver against oracle.} The Python reference solver, which uses
+  only the rules and memoization, agrees with the accelerated Python solver on
+  every position both evaluate for $n\le 4$, and with the C\texttt{++} solver
+  on the game values through $n=5$ in every configuration of the latter.
+  \item \textbf{Invariance to the accelerations.} Through $n=7$ the value
+  returned by the C\texttt{++} solver is the same with the race test on or
+  off, with each symmetry on or off, for storage thresholds $1$ and $16$,
+  and for $1$ and $32$ threads (Table~\ref{tab:ablation} reports the cost of
+  each configuration).
+  \item \textbf{The eight-pawn game.} For $n=8$ the solver returns the same
+  values under both rules with the race test switched off
+  (Section~\ref{sec:ablation}), so no value of the base game depends on Theorem~\ref{thm:race}. Search without symmetry or without the storage
+  threshold was not attempted for $n=8$. For the draw rule the value, the set of
+  winning first moves, and the value without en passant agree with the note
+  accompanying the program of Liedes \citeyear{liedes2016}, which was written
+  independently. For the loss rule the eight-pawn value rests on our solver
+  alone; an error common to all its configurations would not be detected by the checks above beyond the sizes at
+  which the Python oracle runs.
+  \item \textbf{Play against a chess engine (a one-sided check).} The solver
+  plays Stockfish \SFversion~\cite{stockfish}, choosing at random among the
+  value-preserving moves so that the games differ. Stockfish requires kings.
+  In a non-terminal position all pawns stand on ranks 2--7, so the first and
+  eighth ranks are empty; we place the white king on the first rank and the
+  black king on the eighth, on the first pair of squares for which the position
+  is legal, and take Stockfish's move for the side to move, falling back to its
+  best-scored pawn move if it prefers a king move. The kings never move in the
+  game played, but they are present in Stockfish's own look-ahead, so Stockfish
+  is evaluating a different game and is not a strong player of this one. The
+  test is therefore one-sided: a perfect player cannot do worse than the game
+  value against any opponent, so a lost game from a side that is not
+  theoretically lost would expose an error, while winning proves little. We
+  play the solver from the winning side when the game is decisive and as White
+  when it is drawn. Table~\ref{tab:stockfish} reports $100$ games for each $n$ and rule, except the eight-pawn draw-rule game, against Stockfish searching to depth $12$. The solver lost no game.
+\end{enumerate}
+\revend

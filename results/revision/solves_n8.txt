@@ -1,0 +1,6 @@
+### SOLVE n=8 rule=loss minsub=16 
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=18 value=1 (WHITE wins) stored=1568240186 (25.1GB) visits=18251470297 1211.34s (15.1M/s)
+optimal_first_moves: b2b4 c2c4 f2f4 g2g4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=+1 g2g3=-1 g2g4=+1 h2h3=-1 h2h4=-1
+pv: b2b4 a7a5 b4a5 b7b5 a5b6 c7b6 a2a4 b6b5 a4b5 d7d5 b5b6 d5d4 b6b7 d4d3 c2d3 e7e5 b7b8
+### SOLVE n=8 rule=draw minsub=512 

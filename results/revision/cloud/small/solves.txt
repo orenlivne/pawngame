@@ -1,0 +1,812 @@
+### SMALL K=4 n=1 rule=loss start 2026-12-03 15:19:11
+board ranks=4
+n=1 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=0 0.00s (0.0M/s)
+optimal_first_moves: 
+first_move_values: 
+pv: 
+### SMALL K=4 n=1 rule=loss exit=0 end 2026-12-03 15:19:11
+### SMALL K=4 n=1 rule=draw start 2026-12-03 15:19:11
+board ranks=4
+n=1 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=0 (0.0GB) visits=0 0.00s (0.0M/s)
+optimal_first_moves: 
+first_move_values: 
+pv: 
+### SMALL K=4 n=1 rule=draw exit=0 end 2026-12-03 15:19:11
+### SMALL K=4 n=2 rule=loss start 2026-12-03 15:19:11
+board ranks=4
+n=2 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3
+first_move_values: a2b3=-1 b2a3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+### SMALL K=4 n=2 rule=loss exit=0 end 2026-12-03 15:19:11
+### SMALL K=4 n=2 rule=draw start 2026-12-03 15:19:11
+board ranks=4
+n=2 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3
+first_move_values: a2b3=-1 b2a3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+### SMALL K=4 n=2 rule=draw exit=0 end 2026-12-03 15:19:12
+### SMALL K=4 n=3 rule=loss start 2026-12-03 15:19:12
+board ranks=4
+n=3 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+### SMALL K=4 n=3 rule=loss exit=0 end 2026-12-03 15:19:12
+### SMALL K=4 n=3 rule=draw start 2026-12-03 15:19:12
+board ranks=4
+n=3 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+### SMALL K=4 n=3 rule=draw exit=0 end 2026-12-03 15:19:12
+### SMALL K=4 n=4 rule=loss start 2026-12-03 15:19:12
+board ranks=4
+n=4 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+### SMALL K=4 n=4 rule=loss exit=0 end 2026-12-03 15:19:12
+### SMALL K=4 n=4 rule=draw start 2026-12-03 15:19:12
+board ranks=4
+n=4 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+### SMALL K=4 n=4 rule=draw exit=0 end 2026-12-03 15:19:12
+### SMALL K=4 n=5 rule=loss start 2026-12-03 15:19:12
+board ranks=4
+n=5 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+### SMALL K=4 n=5 rule=loss exit=0 end 2026-12-03 15:19:12
+### SMALL K=4 n=5 rule=draw start 2026-12-03 15:19:12
+board ranks=4
+n=5 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+### SMALL K=4 n=5 rule=draw exit=0 end 2026-12-03 15:19:12
+### SMALL K=4 n=6 rule=loss start 2026-12-03 15:19:12
+board ranks=4
+n=6 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3 e2f3 f2e3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1 e2f3=-1 f2e3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+pvfirst e2f3: e2f3 e3e1
+pvfirst f2e3: f2e3 f3f1
+### SMALL K=4 n=6 rule=loss exit=0 end 2026-12-03 15:19:13
+### SMALL K=4 n=6 rule=draw start 2026-12-03 15:19:13
+board ranks=4
+n=6 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3 e2f3 f2e3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1 e2f3=-1 f2e3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+pvfirst e2f3: e2f3 e3e1
+pvfirst f2e3: f2e3 f3f1
+### SMALL K=4 n=6 rule=draw exit=0 end 2026-12-03 15:19:13
+### SMALL K=4 n=7 rule=loss start 2026-12-03 15:19:13
+board ranks=4
+n=7 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.04s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3 e2f3 f2e3 f2g3 g2f3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1 e2f3=-1 f2e3=-1 f2g3=-1 g2f3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+pvfirst e2f3: e2f3 e3e1
+pvfirst f2e3: f2e3 f3f1
+pvfirst f2g3: f2g3 f3f1
+pvfirst g2f3: g2f3 g3g1
+### SMALL K=4 n=7 rule=loss exit=0 end 2026-12-03 15:19:18
+### SMALL K=4 n=7 rule=draw start 2026-12-03 15:19:18
+board ranks=4
+n=7 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.03s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3 e2f3 f2e3 f2g3 g2f3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1 e2f3=-1 f2e3=-1 f2g3=-1 g2f3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+pvfirst e2f3: e2f3 e3e1
+pvfirst f2e3: f2e3 f3f1
+pvfirst f2g3: f2g3 f3f1
+pvfirst g2f3: g2f3 g3g1
+### SMALL K=4 n=7 rule=draw exit=0 end 2026-12-03 15:19:23
+### SMALL K=5 n=1 rule=loss start 2026-12-03 15:19:23
+board ranks=5
+n=1 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2a3
+first_move_values: a2a3=+1
+pv: a2a3
+pvfirst a2a3: a2a3 
+### SMALL K=5 n=1 rule=loss exit=0 end 2026-12-03 15:19:23
+### SMALL K=5 n=1 rule=draw start 2026-12-03 15:19:23
+board ranks=5
+n=1 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2a3
+first_move_values: a2a3=0
+pv: a2a3
+pvfirst a2a3: a2a3 
+### SMALL K=5 n=1 rule=draw exit=0 end 2026-12-03 15:19:23
+### SMALL K=5 n=2 rule=loss start 2026-12-03 15:19:23
+board ranks=5
+n=2 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=6 0.00s (0.0M/s)
+optimal_first_moves: a2a3 b2b3
+first_move_values: a2a3=-1 b2b3=-1
+pv: a2a3 b4b3
+pvfirst a2a3: a2a3 b4b3
+pvfirst b2b3: b2b3 a4a3
+### SMALL K=5 n=2 rule=loss exit=0 end 2026-12-03 15:19:23
+### SMALL K=5 n=2 rule=draw start 2026-12-03 15:19:23
+board ranks=5
+n=2 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=0 (0.0GB) visits=9 0.00s (0.0M/s)
+optimal_first_moves: a2a3 b2b3
+first_move_values: a2a3=0 b2b3=0
+pv: a2a3 b4a3 b2a3
+pvfirst a2a3: a2a3 b4a3 b2a3
+pvfirst b2b3: b2b3 a4b3 a2b3
+### SMALL K=5 n=2 rule=draw exit=0 end 2026-12-03 15:19:23
+### SMALL K=5 n=3 rule=loss start 2026-12-03 15:19:23
+board ranks=5
+n=3 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=1 (0.0GB) visits=42 0.00s (0.0M/s)
+optimal_first_moves: a2a3 b2b3 c2c3
+first_move_values: a2a3=-1 b2b3=-1 c2c3=-1
+pv: a2a3 b4a3 b2a3 c4c3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4c3
+pvfirst c2c3: c2c3 b4c3 b2c3 a4a3
+### SMALL K=5 n=3 rule=loss exit=0 end 2026-12-03 15:19:23
+### SMALL K=5 n=3 rule=draw start 2026-12-03 15:19:23
+board ranks=5
+n=3 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=1 (0.0GB) visits=83 0.00s (0.0M/s)
+optimal_first_moves: a2a3 b2b3 c2c3
+first_move_values: a2a3=0 b2b3=0 c2c3=0
+pv: a2a3 b4a3 b2a3 c4c3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4b3 c2b3
+pvfirst c2c3: c2c3 b4c3 b2c3 a4a3
+### SMALL K=5 n=3 rule=draw exit=0 end 2026-12-03 15:19:23
+### SMALL K=5 n=4 rule=loss start 2026-12-03 15:19:23
+board ranks=5
+n=4 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=2 (0.0GB) visits=135 0.00s (0.1M/s)
+optimal_first_moves: a2a3 d2d3
+first_move_values: a2a3=+1 b2b3=-1 c2c3=-1 d2d3=+1
+pv: a2a3 b4a3 b2a3 c4c3 d2d3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2d3
+pvfirst d2d3: d2d3 c4d3 c2d3 a4a3 b2b3
+### SMALL K=5 n=4 rule=loss exit=0 end 2026-12-03 15:19:24
+### SMALL K=5 n=4 rule=draw start 2026-12-03 15:19:24
+board ranks=5
+n=4 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=11 (0.0GB) visits=318 0.00s (0.1M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 d2d3
+first_move_values: a2a3=0 b2b3=0 c2c3=0 d2d3=0
+pv: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4b3 c2b3 d4d3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3
+pvfirst d2d3: d2d3 c4d3 c2d3 a4a3 b2a3 b4a3
+### SMALL K=5 n=4 rule=draw exit=0 end 2026-12-03 15:19:24
+### SMALL K=5 n=5 rule=loss start 2026-12-03 15:19:24
+board ranks=5
+n=5 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=12 (0.0GB) visits=425 0.00s (0.2M/s)
+optimal_first_moves: c2c3
+first_move_values: a2a3=-1 b2b3=-1 c2c3=+1 d2d3=-1 e2e3=-1
+pv: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3
+### SMALL K=5 n=5 rule=loss exit=0 end 2026-12-03 15:19:24
+### SMALL K=5 n=5 rule=draw start 2026-12-03 15:19:24
+board ranks=5
+n=5 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=33 (0.0GB) visits=761 0.00s (0.3M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 d2d3 e2e3
+first_move_values: a2a3=0 b2b3=0 c2c3=0 d2d3=0 e2e3=0
+pv: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4b3 c2b3 d4d3 e2d3 e4d3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3
+pvfirst d2d3: d2d3 c4d3 c2d3 e4d3 e2d3 a4a3 b2a3 b4a3
+pvfirst e2e3: e2e3 d4e3 d2e3 a4a3 b2a3 b4a3 c2c3
+### SMALL K=5 n=5 rule=draw exit=0 end 2026-12-03 15:19:24
+### SMALL K=5 n=6 rule=loss start 2026-12-03 15:19:24
+board ranks=5
+n=6 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=28 (0.0GB) visits=715 0.00s (0.3M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 d2d3 e2e3 f2f3
+first_move_values: a2a3=-1 b2b3=-1 c2c3=-1 d2d3=-1 e2e3=-1 f2f3=-1
+pv: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4f3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4f3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4c3 d2c3 d4c3 e2e3 f4f3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3 f4f3
+pvfirst d2d3: d2d3 c4d3 c2d3 e4d3 e2d3 f4f3 a2a3 b4b3
+pvfirst e2e3: e2e3 d4e3 d2e3 f4f3 a2a3 b4a3 b2a3 c4c3
+pvfirst f2f3: f2f3 e4f3 e2f3 a4a3 b2a3 b4a3 c2c3 d4d3
+### SMALL K=5 n=6 rule=loss exit=0 end 2026-12-03 15:19:24
+### SMALL K=5 n=6 rule=draw start 2026-12-03 15:19:24
+board ranks=5
+n=6 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=75 (0.0GB) visits=1735 0.00s (0.7M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 d2d3 e2e3 f2f3
+first_move_values: a2a3=0 b2b3=0 c2c3=0 d2d3=0 e2e3=0 f2f3=0
+pv: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4b3 c2b3 d4d3 e2d3 e4d3 f2f3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3 f4e3 f2e3
+pvfirst d2d3: d2d3 c4d3 c2d3 e4d3 e2d3 a4a3 b2a3 b4a3 f2f3
+pvfirst e2e3: e2e3 d4e3 d2e3 f4e3 f2e3 a4a3 b2a3 b4a3 c2c3
+pvfirst f2f3: f2f3 e4f3 e2f3 a4a3 b2a3 b4a3 c2c3 d4c3 d2c3
+### SMALL K=5 n=6 rule=draw exit=0 end 2026-12-03 15:19:25
+### SMALL K=5 n=7 rule=loss start 2026-12-03 15:19:25
+board ranks=5
+n=7 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=66 (0.0GB) visits=1382 0.11s (0.0M/s)
+optimal_first_moves: d2d3
+first_move_values: a2a3=-1 b2b3=-1 c2c3=-1 d2d3=+1 e2e3=-1 f2f3=-1 g2g3=-1
+pv: d2d3 c4d3 c2d3 e4d3 e2d3 a4a3 b2b3 f4f3 g2g3
+pvfirst d2d3: d2d3 c4d3 c2d3 e4d3 e2d3 a4a3 b2b3 f4f3 g2g3
+### SMALL K=5 n=7 rule=loss exit=0 end 2026-12-03 15:19:30
+### SMALL K=5 n=7 rule=draw start 2026-12-03 15:19:30
+board ranks=5
+n=7 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=176 (0.0GB) visits=3209 0.14s (0.0M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 d2d3 e2e3 f2f3 g2g3
+first_move_values: a2a3=0 b2b3=0 c2c3=0 d2d3=0 e2e3=0 f2f3=0 g2g3=0
+pv: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3 g4g3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3 g4g3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4b3 c2b3 d4d3 e2d3 e4d3 f2f3 g4f3 g2f3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3 f4e3 f2e3 g4g3
+pvfirst d2d3: d2d3 c4d3 c2d3 e4d3 e2d3 a4a3 b2a3 b4a3 f2f3 g4f3 g2f3
+pvfirst e2e3: e2e3 d4e3 d2e3 f4e3 f2e3 a4a3 b2a3 b4a3 c2c3 g4g3
+pvfirst f2f3: f2f3 e4f3 e2f3 g4f3 g2f3 a4a3 b2a3 b4a3 c2c3 d4c3 d2c3
+pvfirst g2g3: g2g3 f4g3 f2g3 a4a3 b2a3 b4a3 c2c3 d4c3 d2c3 e4e3
+### SMALL K=5 n=7 rule=draw exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=1 rule=loss start 2026-12-03 15:19:34
+board ranks=6
+n=1 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=0 (0.0GB) visits=1 0.00s (0.0M/s)
+optimal_first_moves: a2a4
+first_move_values: a2a3=-1 a2a4=+1
+pv: a2a4
+pvfirst a2a4: a2a4 
+### SMALL K=6 n=1 rule=loss exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=1 rule=draw start 2026-12-03 15:19:34
+board ranks=6
+n=1 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=0 (0.0GB) visits=2 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4
+first_move_values: a2a3=0 a2a4=0
+pv: a2a4
+pvfirst a2a3: a2a3 a5a4
+pvfirst a2a4: a2a4 
+### SMALL K=6 n=1 rule=draw exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=2 rule=loss start 2026-12-03 15:19:34
+board ranks=6
+n=2 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=1 (0.0GB) visits=33 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1
+pv: a2a4 b5a4 b2b4 a4b3
+pvfirst a2a3: a2a3 a5a4 b2b4 a4b3 a3a4 b5a4
+pvfirst a2a4: a2a4 b5a4 b2b4 a4b3
+pvfirst b2b3: b2b3 b5b4 a2a4 b4a3 b3b4 a5b4
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3
+### SMALL K=6 n=2 rule=loss exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=2 rule=draw start 2026-12-03 15:19:34
+board ranks=6
+n=2 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=1 (0.0GB) visits=45 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1
+pv: a2a4 b5a4 b2b4 a4b3
+pvfirst a2a3: a2a3 a5a4 b2b4 a4b3 a3a4 b5a4
+pvfirst a2a4: a2a4 b5a4 b2b4 a4b3
+pvfirst b2b3: b2b3 b5b4 a2a4 b4a3 b3b4 a5b4
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3
+### SMALL K=6 n=2 rule=draw exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=3 rule=loss start 2026-12-03 15:19:34
+board ranks=6
+n=3 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=9 (0.0GB) visits=409 0.00s (0.2M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1
+pv: a2a4 b5a4 b2b4 a5b4 c2c4 b4c3
+pvfirst a2a3: a2a3 c5c4 b2b4 a5b4 a3b4 c4c3
+pvfirst a2a4: a2a4 b5a4 b2b4 a5b4 c2c4 b4c3
+pvfirst b2b3: b2b3 b5b4 a2a4 b4a3 c2c4 a3a2 b3b4 a5b4
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3 c2c4 b5c4
+pvfirst c2c3: c2c3 a5a4 b2b4 c5b4 c3b4 a4a3
+pvfirst c2c4: c2c4 b5c4 a2a4 c4c3 b2c3 c5c4
+### SMALL K=6 n=3 rule=loss exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=3 rule=draw start 2026-12-03 15:19:34
+board ranks=6
+n=3 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=19 (0.0GB) visits=576 0.00s (0.2M/s)
+optimal_first_moves: a2a3 a2a4 c2c3 c2c4
+first_move_values: a2a3=0 a2a4=0 b2b3=-1 b2b4=-1 c2c3=0 c2c4=0
+pv: a2a4 b5a4 c2c4 a4a3 b2a3 a5a4
+pvfirst a2a3: a2a3 c5c3 b2c3 a5a4 c3c4 b5c4 c2c3
+pvfirst a2a4: a2a4 b5a4 c2c4 a4a3 b2a3 a5a4
+pvfirst c2c3: c2c3 a5a3 b2a3 c5c4 a3a4 b5a4 a2a3
+pvfirst c2c4: c2c4 b5c4 a2a4 c4c3 b2c3 c5c4
+### SMALL K=6 n=3 rule=draw exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=4 rule=loss start 2026-12-03 15:19:34
+board ranks=6
+n=4 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=113 (0.0GB) visits=2467 0.00s (0.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1
+pv: a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 b3b4 a5b4
+pvfirst a2a3: a2a3 c5c4 b2b4 c4b3 c2b3 d5d3 a3a4 b5b4
+pvfirst a2a4: a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 b3b4 a5b4
+pvfirst b2b3: b2b3 b5b4 a2a4 b4a3 c2c4 d5c4 b3c4 a3a2 d2d4 c5d4 c4c5 a2a1
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3 c2c4 b5c4 d2d4 c4d3
+pvfirst c2c3: c2c3 c5c4 a2a4 b5a4 b2b4 c4b3 d2d4 b3b2 c3c4 d5c4 d4d5 b2b1
+pvfirst c2c4: c2c4 b5c4 a2a4 c4c3 b2c3 c5c4 d2d4 c4d3 c3c4 d5c4
+pvfirst d2d3: d2d3 b5b4 a2a4 b4a3 b2a3 c5c3 d3c4 d5c4 a3a4 c4c3
+pvfirst d2d4: d2d4 c5d4 a2a4 b5a4 b2b4 a4b3 c2b3 d4d3 b3b4 a5b4
+### SMALL K=6 n=4 rule=loss exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=4 rule=draw start 2026-12-03 15:19:34
+board ranks=6
+n=4 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=336 (0.0GB) visits=5683 0.00s (2.0M/s)
+optimal_first_moves: a2a3 d2d3
+first_move_values: a2a3=0 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=0 d2d4=-1
+pv: a2a3 b5b3 a3b4 a5b4 d2d4 c5d4 b2b3 d4d3 c2d3 d5d4
+pvfirst a2a3: a2a3 b5b3 a3b4 a5b4 d2d4 c5d4 b2b3 d4d3 c2d3 d5d4
+pvfirst d2d3: d2d3 c5c3 d3c4 d5c4 a2a4 b5a4 c2c3 a4a3 b2a3 a5a4
+### SMALL K=6 n=4 rule=draw exit=0 end 2026-12-03 15:19:34
+### SMALL K=6 n=5 rule=loss start 2026-12-03 15:19:34
+board ranks=6
+n=5 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=1173 (0.0GB) visits=18776 0.00s (7.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1
+pv: a2a4 b5a4 b2b4 a4b3 c2b3 e5e4 d2d4 e4d3 e2d3 d5d4 b3b4 a5b4
+pvfirst a2a3: a2a3 e5e4 b2b4 a5b4 a3b4 c5b4 c2c4 b4c3 d2c3 e4e3 c3c4 b5c4
+pvfirst a2a4: a2a4 b5a4 b2b4 a4b3 c2b3 e5e4 d2d4 e4d3 e2d3 d5d4 b3b4 a5b4
+pvfirst b2b3: b2b3 e5e4 a2a4 b5b4 c2c4 d5c4 b3c4 b4b3 d2d4 e4d3 e2d3 b3b2 d3d4 c5d4 c4c5 b2b1
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3 c2c4 b5c4 d2d4 c4d3 e2d3 a3a2 d3d4 c5d4
+pvfirst c2c3: c2c3 a5a4 b2b4 a4b3 a2b3 b5b4 c3b4 c5b4 d2d4 e5d4 e2e4 d4e3
+pvfirst c2c4: c2c4 b5c4 a2a4 c4c3 b2c3 e5e4 d2d4 c5d4 c3d4 e4e3
+pvfirst d2d3: d2d3 a5a4 b2b4 a4b3 a2b3 b5b4 c2c4 b4c3 e2e4 d5e4 d3e4 c3c2 b3b4 c5b4
+pvfirst d2d4: d2d4 c5d4 a2a4 b5a4 b2b4 a4b3 c2b3 d4d3 e2d3 e5e3 d3e4 d5e4 b3b4 a5b4
+pvfirst e2e3: e2e3 a5a4 b2b4 a4b3 a2b3 b5b4 c2c4 d5c4 b3c4 b4b3 d2d4 e5d4 e3d4 b3b2 d4c5 b2b1
+pvfirst e2e4: e2e4 d5e4 a2a4 b5a4 b2b4 a4b3 c2b3 e4e3 d2e3 e5e4 b3b4 a5b4
+### SMALL K=6 n=5 rule=loss exit=0 end 2026-12-03 15:19:35
+### SMALL K=6 n=5 rule=draw start 2026-12-03 15:19:35
+board ranks=6
+n=5 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=4271 (0.0GB) visits=61896 0.00s (12.7M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 c2c3 d2d3 e2e3 e2e4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=-1 c2c3=0 c2c4=-1 d2d3=0 d2d4=-1 e2e3=0 e2e4=0
+pv: a2a4 b5a4 c2c3 a4a3 b2a3 d5d3 e2d3 a5a4 c3c4 e5e3 d3e4
+pvfirst a2a3: a2a3 a5a4 e2e4 d5e4 b2b3 e4e3 d2e3 c5c3 b3a4 b5a4 e3e4
+pvfirst a2a4: a2a4 b5a4 c2c3 a4a3 b2a3 d5d3 e2d3 a5a4 c3c4 e5e3 d3e4
+pvfirst b2b3: b2b3 a5a3 b3a4 b5a4 c2c4 d5c4 d2d4 c4d3 e2d3 a4a3 d3d4 c5d4
+pvfirst c2c3: c2c3 a5a4 b2b4 a4b3 a2b3 d5d3 c3d4 c5d4 e2e4 d4e3 d2e3 b5b4 e3e4
+pvfirst d2d3: d2d3 a5a3 b2a3 c5c3 d3c4 d5c4 e2e4 c4c3 a3a4 b5a4 a2a3
+pvfirst e2e3: e2e3 a5a4 a2a3 b5b4 d2d3 b4a3 b2a3 c5c3 d3c4 d5c4 e3e4 c4c3
+pvfirst e2e4: e2e4 d5e4 c2c3 e4e3 d2e3 b5b3 a2b3 e5e4 b3b4 a5b4 c3b4 c5b4 b2b3
+### SMALL K=6 n=5 rule=draw exit=0 end 2026-12-03 15:19:35
+### SMALL K=6 n=6 rule=loss start 2026-12-03 15:19:35
+board ranks=6
+n=6 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=9970 (0.0GB) visits=140661 0.01s (15.3M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 f2f4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1
+pv: a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 e2d3 e5e4 d3e4 f5e4 d2d4 e4d3 f2f4 d3d2 f4f5 d2d1
+pvfirst a2a3: a2a3 d5d4 b2b4 a5b4 a3b4 c5b4 c2c4 d4c3 d2c3 b4c3 e2e4 f5e4 f2f4 e4f3
+pvfirst a2a4: a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 e2d3 e5e4 d3e4 f5e4 d2d4 e4d3 f2f4 d3d2 f4f5 d2d1
+pvfirst b2b3: b2b3 d5d4 a2a4 b5a4 b3a4 c5c3 d2c3 d4c3 e2e4 f5e4 f2f4 e4f3
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3 c2c4 b5c4 d2d4 c4d3 e2d3 a3a2 f2f4 e5f4 d3d4 c5d4
+pvfirst c2c3: c2c3 c5c4 a2a4 b5a4 b2b4 c4b3 d2d4 e5d4 c3d4 b3b2 e2e4 d5e4 d4d5 b2b1
+pvfirst c2c4: c2c4 b5c4 a2a4 c4c3 b2c3 e5e4 d2d4 e4d3 e2d3 f5f3 c3c4 d5d4
+pvfirst d2d3: d2d3 a5a4 b2b4 a4b3 a2b3 f5f3 e2f3 b5b4 c2c4 b4c3 b3b4 c5b4 d3d4 e5d4 f3f4 c3c2 f4f5 c2c1
+pvfirst d2d4: d2d4 c5d4 a2a4 b5a4 b2b4 a4b3 c2b3 d4d3 e2d3 f5f3 b3b4 a5b4 d3d4 e5d4
+pvfirst e2e3: e2e3 c5c4 a2a4 b5a4 b2b4 c4b3 c2b3 a4b3 d2d4 e5d4 e3d4 b3b2 f2f4 b2b1
+pvfirst e2e4: e2e4 d5e4 a2a4 b5a4 b2b4 a4b3 c2b3 e4e3 d2e3 e5e4 f2f4 e4f3 b3b4 a5b4 e3e4 f5e4
+pvfirst f2f3: f2f3 c5c4 a2a4 b5a4 b2b4 c4b3 c2b3 a4b3 d2d4 e5d4 e2e4 d4e3 f3f4 b3b2
+pvfirst f2f4: f2f4 e5f4 a2a4 b5a4 b2b4 a4b3 c2b3 f4f3 e2f3 c5c4 b3c4 d5c4 d2d4 c4d3 f3f4 d3d2
+### SMALL K=6 n=6 rule=loss exit=0 end 2026-12-03 15:19:35
+### SMALL K=6 n=6 rule=draw start 2026-12-03 15:19:35
+board ranks=6
+n=6 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=40032 (0.0GB) visits=526545 0.03s (18.3M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 d2d3 e2e3 f2f3
+first_move_values: a2a3=0 a2a4=-1 b2b3=0 b2b4=-1 c2c3=0 c2c4=-1 d2d3=0 d2d4=-1 e2e3=0 e2e4=-1 f2f3=0 f2f4=-1
+pv: a2a3 a5a4 b2b3 c5c4 b3a4 b5a4 d2d4 c4d3 c2d3 f5f3 e2f3 d5d4 f3f4 e5f4 f2f3
+pvfirst a2a3: a2a3 a5a4 b2b3 c5c4 b3a4 b5a4 d2d4 c4d3 c2d3 f5f3 e2f3 d5d4 f3f4 e5f4 f2f3
+pvfirst b2b3: b2b3 a5a3 b3a4 b5a4 d2d4 c5d4 e2e3 d4e3 f2e3 a4a3 c2c4 d5c4 e3e4 f5e4
+pvfirst c2c3: c2c3 a5a4 b2b4 a4b3 a2b3 f5f3 e2f3 d5d3 c3d4 c5d4 b3b4 d4d3 f3f4 e5f4 f2f3
+pvfirst d2d3: d2d3 a5a4 a2a3 e5e3 d3e4 d5e4 f2f4 e4f3 e2f3 c5c3 b2c3 f5f4 c3c4 b5c4 c2c3
+pvfirst e2e3: e2e3 f5f3 e3f4 e5f4 b2b4 a5b4 c2c3 b4c3 d2c3 f4f3 a2a4 b5a4 c3c4 d5c4
+pvfirst f2f3: f2f3 a5a4 a2a3 b5b4 e2e3 b4a3 b2a3 d5d3 e3d4 e5d4 c2c4 d4c3 d2c3 c5c4 f3f4
+### SMALL K=6 n=6 rule=draw exit=0 end 2026-12-03 15:19:36
+### SMALL K=6 n=7 rule=loss start 2026-12-03 15:19:36
+board ranks=6
+n=7 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=80572 (0.0GB) visits=1115769 0.24s (4.6M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 f2f4 g2g3 g2g4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1 g2g3=-1 g2g4=-1
+pv: a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 e2d3 g5g4 f2f4 e5f4 b3b4 a5b4 d3d4 c5d4 d2d3 b4b3 g2g3 f4g3
+pvfirst a2a3: a2a3 c5c4 b2b4 a5b4 a3b4 d5d4 e2e4 d4e3 d2e3 c4c3 f2f4 e5f4 e3f4 g5f4 g2g4 f4g3
+pvfirst a2a4: a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 e2d3 g5g4 f2f4 e5f4 b3b4 a5b4 d3d4 c5d4 d2d3 b4b3 g2g3 f4g3
+pvfirst b2b3: b2b3 c5c4 b3c4 d5c4 a2a4 b5a4 d2d4 c4d3 c2d3 a4a3 e2e4 f5e4 d3e4 a3a2 f2f4 e5f4 e4e5 a2a1
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3 c2c4 b5c4 d2d4 c4d3 e2d3 a3a2 f2f4 e5f4 g2g4 f4g3 d3d4 c5d4
+pvfirst c2c3: c2c3 e5e4 a2a4 b5a4 b2b4 a4b3 d2d4 e4d3 e2d3 b3b2 f2f4 g5f4 g2g4 f4g3 c3c4 d5c4 d3c4 b2b1
+pvfirst c2c4: c2c4 b5c4 a2a4 c4c3 b2c3 g5g4 d2d4 c5d4 c3d4 e5d4 e2e4 d4e3 f2e3 g4g3 e3e4 d5e4
+pvfirst d2d3: d2d3 b5b4 a2a4 b4a3 b2a3 d5d4 c2c4 d4c3 e2e4 f5e4 d3e4 c3c2 f2f4 e5f4 e4e5 c2c1
+pvfirst d2d4: d2d4 c5d4 a2a4 b5a4 b2b4 a4b3 c2b3 d4d3 e2d3 g5g3 f2g3 e5e3 d3e4 d5e4 b3b4 a5b4 g3g4 f5g4 g2g3 b4b3
+pvfirst e2e3: e2e3 a5a4 b2b4 a4b3 a2b3 c5c4 b3c4 b5c4 d2d4 c4d3 c2d3 d5d4 e3d4 e5d4 f2f4 g5f4 g2g4 f4g3
+pvfirst e2e4: e2e4 d5e4 a2a4 b5a4 b2b4 a4b3 c2b3 e4e3 d2e3 g5g4 f2f4 e5f4 e3f4 g4g3 b3b4 a5b4
+pvfirst f2f3: f2f3 e5e4 f3e4 d5e4 a2a4 b5a4 b2b4 a4b3 c2b3 f5f4 d2d4 e4d3 e2d3 g5g3 b3b4 a5b4 d3d4 c5d4
+pvfirst f2f4: f2f4 e5f4 a2a4 b5a4 b2b4 a4b3 c2b3 f4f3 e2f3 g5g3 f3g4 f5g4 d2d4 c5d4 b3b4 a5b4 g2g3 b4b3
+pvfirst g2g3: g2g3 e5e4 a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 e2d3 g5g4 d3e4 f5e4 d2d4 e4d3 f2f4 g4f3 b3b4 a5b4 g3g4 d3d2 g4g5 d2d1
+pvfirst g2g4: g2g4 f5g4 a2a4 b5a4 b2b4 a4b3 c2b3 g4g3 f2g3 e5e4 d2d4 e4d3 e2d3 g5g4 b3b4 a5b4 d3d4 c5d4
+### SMALL K=6 n=7 rule=loss exit=0 end 2026-12-03 15:19:41
+### SMALL K=6 n=7 rule=draw start 2026-12-03 15:19:41
+board ranks=6
+n=7 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=378411 (0.0GB) visits=4783595 0.45s (10.7M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 e2e3 f2f3 g2g3
+first_move_values: a2a3=0 a2a4=-1 b2b3=0 b2b4=-1 c2c3=0 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=0 e2e4=-1 f2f3=0 f2f4=-1 g2g3=0 g2g4=-1
+pv: a2a3 a5a4 b2b3 g5g3 f2g3 e5e4 b3a4 b5a4 c2c4 d5c4 e2e3 c4c3 d2c3 c5c4 g3g4 f5g4 g2g3
+pvfirst a2a3: a2a3 a5a4 b2b3 g5g3 f2g3 e5e4 b3a4 b5a4 c2c4 d5c4 e2e3 c4c3 d2c3 c5c4 g3g4 f5g4 g2g3
+pvfirst b2b3: b2b3 a5a3 b3a4 b5a4 c2c4 d5c4 e2e3 a4a3 g2g4 f5g4 e3e4 c4c3 d2c3 g4g3 f2g3 c5c4 g3g4
+pvfirst c2c3: c2c3 a5a4 b2b4 a4b3 a2b3 c5c4 b3c4 b5c4 g2g4 f5g4 d2d3 g4g3 f2g3 e5e3 d3c4 d5c4 g3g4
+pvfirst e2e3: e2e3 a5a4 f2f4 e5f4 e3f4 g5f4 b2b3 a4b3 a2b3 f4f3 g2f3 c5c3 d2c3 f5f4 b3b4 d5d3 c3d4
+pvfirst f2f3: f2f3 g5g3 f3g4 f5g4 a2a4 b5a4 c2c3 a4a3 b2a3 g4g3 d2d4 c5d4 c3d4 e5d4 e2e4 d4e3 a3a4 e3e2
+pvfirst g2g3: g2g3 a5a4 a2a3 b5b4 g3g4 f5g4 e2e3 b4a3 b2a3 g4g3 f2g3 d5d3 c2d3 g5g4 d3d4 c5d4 e3d4 e5d4 d2d3
+### SMALL K=6 n=7 rule=draw exit=0 end 2026-12-03 15:19:45
+### SMALL K=7 n=1 rule=loss start 2026-12-03 15:19:45
+board ranks=7
+n=1 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=3 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4
+first_move_values: a2a3=-1 a2a4=-1
+pv: a2a4 a6a5
+pvfirst a2a3: a2a3 a6a4
+pvfirst a2a4: a2a4 a6a5
+### SMALL K=7 n=1 rule=loss exit=0 end 2026-12-03 15:19:45
+### SMALL K=7 n=1 rule=draw start 2026-12-03 15:19:45
+board ranks=7
+n=1 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=0 (0.0GB) visits=3 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4
+first_move_values: a2a3=0 a2a4=0
+pv: a2a4 a6a5
+pvfirst a2a3: a2a3 a6a4
+pvfirst a2a4: a2a4 a6a5
+### SMALL K=7 n=1 rule=draw exit=0 end 2026-12-03 15:19:45
+### SMALL K=7 n=2 rule=loss start 2026-12-03 15:19:45
+board ranks=7
+n=2 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=0 (0.0GB) visits=54 0.00s (0.0M/s)
+optimal_first_moves: a2a4 b2b4
+first_move_values: a2a3=-1 a2a4=+1 b2b3=-1 b2b4=+1
+pv: a2a4 b6b4 a4b5 a6b5 b2b4
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 b2b4
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 a2a4
+### SMALL K=7 n=2 rule=loss exit=0 end 2026-12-03 15:19:45
+### SMALL K=7 n=2 rule=draw start 2026-12-03 15:19:45
+board ranks=7
+n=2 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=2 (0.0GB) visits=89 0.00s (0.0M/s)
+optimal_first_moves: a2a4 b2b4
+first_move_values: a2a3=-1 a2a4=0 b2b3=-1 b2b4=0
+pv: a2a4 b6b4 a4b5 a6b5 b2b4
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 b2b4
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 a2a4
+### SMALL K=7 n=2 rule=draw exit=0 end 2026-12-03 15:19:45
+### SMALL K=7 n=3 rule=loss start 2026-12-03 15:19:45
+board ranks=7
+n=3 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=43 (0.0GB) visits=992 0.00s (0.4M/s)
+optimal_first_moves: b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=-1
+pv: b2b4 a6a4 b4a5 b6a5 a2a4 c6c4 c2c3
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 a2a4 c6c4 c2c3
+### SMALL K=7 n=3 rule=loss exit=0 end 2026-12-03 15:19:45
+### SMALL K=7 n=3 rule=draw start 2026-12-03 15:19:45
+board ranks=7
+n=3 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=132 (0.0GB) visits=2253 0.00s (0.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b4 c2c3 c2c4
+first_move_values: a2a3=0 a2a4=0 b2b3=-1 b2b4=0 c2c3=0 c2c4=0
+pv: a2a4 c6c4 a4a5 b6a5 b2b3 c4b3 c2b3 a5a4 b3a4 a6a5
+pvfirst a2a3: a2a3 a6a4 b2b4 c6c4 b4c5 b6c5 c2c4
+pvfirst a2a4: a2a4 c6c4 a4a5 b6a5 b2b3 c4b3 c2b3 a5a4 b3a4 a6a5
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 a2a4 c6c4 c2c3
+pvfirst c2c3: c2c3 a6a4 b2b4 a4a3 b4b5 c6b5 c3c4 b5c4
+pvfirst c2c4: c2c4 a6a4 c4c5 b6c5 b2b3 a4b3 a2b3 c5c4 b3c4 c6c5
+### SMALL K=7 n=3 rule=draw exit=0 end 2026-12-03 15:19:46
+### SMALL K=7 n=4 rule=loss start 2026-12-03 15:19:46
+board ranks=7
+n=4 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=1073 (0.0GB) visits=14876 0.00s (5.1M/s)
+optimal_first_moves: b2b4 c2c4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1
+pv: b2b4 a6a4 b4a5 b6a5 c2c4 a5a4 a2a3 d6d4 c4d5 c6d5 d2d4
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 c2c4 a5a4 a2a3 d6d4 c4d5 c6d5 d2d4
+pvfirst c2c4: c2c4 a6a4 d2d4 a4a3 b2a3 b6b4 c4b5 c6b5 d4d5 b5b4 a3b4
+### SMALL K=7 n=4 rule=loss exit=0 end 2026-12-03 15:19:46
+### SMALL K=7 n=4 rule=draw start 2026-12-03 15:19:46
+board ranks=7
+n=4 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=2730 (0.0GB) visits=38122 0.00s (12.6M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0
+pv: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 d2d4 c4d3 c2d3 d6d4
+pvfirst a2a3: a2a3 c6c4 b2b4 c4c3 d2c3 d6d5 a3a4 a6a5 b4a5 b6a5 c3c4 d5c4 c2c3
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 d2d4 c4d3 c2d3 d6d4
+pvfirst b2b3: b2b3 b6b4 c2c3 a6a5 c3c4 d6d4 c4d5 c6d5 d2d4 a5a4 b3a4 b4b3 a2b3
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 a2a4 c6c4 d2d4 c4d3 c2d3 d6d4
+pvfirst c2c3: c2c3 a6a4 b2b4 a4a3 d2d4 c6c4 d4c5 d6c5 b4c5 b6c5 c3c4
+pvfirst c2c4: c2c4 a6a4 b2b4 a4b3 a2b3 b6b4 c4b5 c6b5 d2d4 b5b4 d4d5
+pvfirst d2d3: d2d3 a6a4 c2c4 a4a3 b2a3 b6b5 c4b5 c6b5 a3a4 b5a4 d3d4 a4a3 d4d5
+pvfirst d2d4: d2d4 b6b4 d4d5 c6d5 c2c3 b4c3 b2c3 d5d4 c3d4 a6a4 d4d5 a4a3
+### SMALL K=7 n=4 rule=draw exit=0 end 2026-12-03 15:19:46
+### SMALL K=7 n=5 rule=loss start 2026-12-03 15:19:46
+board ranks=7
+n=5 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=16803 (0.0GB) visits=202482 0.01s (17.3M/s)
+optimal_first_moves: a2a4 c2c4 e2e4
+first_move_values: a2a3=-1 a2a4=+1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=+1
+pv: a2a4 b6b4 a4b5 a6b5 d2d4 b5b4 e2e4 b4b3 c2b3 c6c4 d4c5 d6c5 e4e5 c5c4 b3c4
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 d2d4 b5b4 e2e4 b4b3 c2b3 c6c4 d4c5 d6c5 e4e5 c5c4 b3c4
+pvfirst c2c4: c2c4 a6a4 b2b4 a4b3 a2b3 b6b4 c4b5 c6b5 d2d4 b5b4 e2e4 d6d5 e4e5
+pvfirst e2e4: e2e4 a6a4 c2c4 a4a3 b2a3 b6b4 c4b5 c6b5 e4e5 d6e5 d2d3 b5b4 a3b4 e5e4 d3e4 e6e5 b4b5
+### SMALL K=7 n=5 rule=loss exit=0 end 2026-12-03 15:19:46
+### SMALL K=7 n=5 rule=draw start 2026-12-03 15:19:46
+board ranks=7
+n=5 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=49143 (0.0GB) visits=613409 0.02s (25.1M/s)
+optimal_first_moves: a2a3 a2a4 b2b4 c2c4 d2d4 e2e3 e2e4
+first_move_values: a2a3=0 a2a4=0 b2b3=-1 b2b4=0 c2c3=-1 c2c4=0 d2d3=-1 d2d4=0 e2e3=0 e2e4=0
+pv: a2a4 b6b4 a4b5 a6b5 d2d4 b5b4 c2c4 b4c3 b2c3 c6c4 d4c5 d6c5 e2e4 c5c4 e4e5
+pvfirst a2a3: a2a3 a6a4 b2b4 a4b3 c2b3 d6d4 e2e4 d4e3 d2e3 e6e4 a3a4 c6c5 a4a5 b6a5 b3b4 a5b4
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 d2d4 b5b4 c2c4 b4c3 b2c3 c6c4 d4c5 d6c5 e2e4 c5c4 e4e5
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 a2a4 c6c4 e2e4 c4c3 d2c3 d6d5 e4d5 e6d5 c3c4 d5c4 c2c3
+pvfirst c2c4: c2c4 a6a4 b2b4 a4b3 a2b3 b6b4 c4b5 c6b5 d2d4 b5b4 d4d5 e6d5 e2e4 d5e4
+pvfirst d2d4: d2d4 a6a4 c2c4 a4a3 b2a3 b6b5 c4b5 c6b5 d4d5 e6d5 a3a4 b5a4 e2e4 d5e4 a2a3 e4e3
+pvfirst e2e3: e2e3 a6a4 b2b4 a4b3 a2b3 b6b5 b3b4 c6c4 d2d4 c4c3 d4d5 e6d5 e3e4 d5e4
+pvfirst e2e4: e2e4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 d6d4 e4d5 e6d5 c4d5 c6d5 d2d4
+### SMALL K=7 n=5 rule=draw exit=0 end 2026-12-03 15:19:46
+### SMALL K=7 n=6 rule=loss start 2026-12-03 15:19:46
+board ranks=7
+n=6 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=241520 (0.0GB) visits=2768482 0.17s (16.5M/s)
+optimal_first_moves: a2a4 b2b4 c2c4 d2d4 e2e4 f2f4
+first_move_values: a2a3=-1 a2a4=+1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=+1 e2e3=-1 e2e4=+1 f2f3=-1 f2f4=+1
+pv: a2a4 b6b4 a4b5 a6b5 d2d4 b5b4 c2c4 b4c3 b2c3 c6c4 d4c5 d6c5 e2e4 c5c4 f2f4 e6e5 f4f5
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 d2d4 b5b4 c2c4 b4c3 b2c3 c6c4 d4c5 d6c5 e2e4 c5c4 f2f4 e6e5 f4f5
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 c2c4 a5a4 d2d4 a4a3 e2e4 f6f4 e4f5 e6f5 c4c5 d6c5 d4c5 f5f4 f2f3
+pvfirst c2c4: c2c4 a6a4 e2e4 a4a3 b2a3 b6b4 c4b5 c6b5 d2d4 b5b4 a3b4 f6f4 e4f5 e6f5 b4b5 f5f4 b5b6 f4f3 b6b7
+pvfirst d2d4: d2d4 a6a4 e2e4 a4a3 b2a3 b6b4 a3b4 c6c4 d4c5 d6c5 b4c5 f6f4 e4f5 e6f5 c5c6 f5f4 c6c7
+pvfirst e2e4: e2e4 a6a4 c2c4 a4a3 b2a3 b6b4 c4b5 c6b5 d2d4 b5b4 a3b4 f6f4 e4f5 e6f5 b4b5 f5f4 b5b6 f4f3 b6b7
+pvfirst f2f4: f2f4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 b4c3 d2c3 c6c4 b3c4 d6d4 c4d5 e6d5 f4f5 d5d4 c3d4
+### SMALL K=7 n=6 rule=loss exit=0 end 2026-12-03 15:19:47
+### SMALL K=7 n=6 rule=draw start 2026-12-03 15:19:47
+board ranks=7
+n=6 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=799151 (0.0GB) visits=9412530 0.51s (18.5M/s)
+optimal_first_moves: a2a3 a2a4 b2b4 c2c3 c2c4 d2d3 d2d4 e2e4 f2f3 f2f4
+first_move_values: a2a3=0 a2a4=0 b2b3=-1 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=-1 e2e4=0 f2f3=0 f2f4=0
+pv: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 b4c5 d6c5 e2e4 b5b4 d2d3 b4b3 c2b3 f6f4 e4f5 e6f5 f2f4 c5c4 b3c4
+pvfirst a2a3: a2a3 a6a4 b2b4 a4b3 c2b3 e6e4 d2d4 e4d3 e2d3 d6d4 f2f4 f6f5 a3a4 c6c5 a4a5 b6a5 b3b4 a5b4
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 b4c5 d6c5 e2e4 b5b4 d2d3 b4b3 c2b3 f6f4 e4f5 e6f5 f2f4 c5c4 b3c4
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 a2a4 c6c4 d2d4 c4d3 c2d3 d6d4 e2e4 f6f4 e4f5 e6f5 f2f4
+pvfirst c2c3: c2c3 a6a4 b2b4 a4b3 a2b3 b6b4 c3b4 e6e4 b4b5 c6b5 d2d4 e4d3 e2d3 b5b4 f2f4 d6d4 f4f5
+pvfirst c2c4: c2c4 a6a4 b2b4 a4b3 a2b3 d6d4 c4d5 c6d5 d2d4 e6e4 f2f4 e4f3 e2f3 b6b4 f3f4 f6f5
+pvfirst d2d3: d2d3 a6a4 c2c4 d6d4 c4d5 c6d5 b2b4 a4b3 a2b3 d5d4 e2e4 d4e3 f2e3 b6b4 d3d4 f6f5 d4d5 e6d5 e3e4 d5e4
+pvfirst d2d4: d2d4 a6a4 c2c4 f6f4 b2b4 a4b3 a2b3 f4f3 e2f3 e6e5 d4e5 d6e5 c4c5 b6c5 f3f4 e5f4 b3b4 c5b4 f2f3 b4b3
+pvfirst e2e4: e2e4 a6a4 c2c4 a4a3 b2a3 b6b5 c4b5 c6b5 e4e5 d6e5 d2d3 e5e4 d3e4 f6f4 e4f5 e6f5 f2f4 b5b4 a3b4
+pvfirst f2f3: f2f3 a6a4 e2e4 b6b4 d2d4 a4a3 b2a3 b4a3 d4d5 c6d5 e4d5 e6d5 c2c4 d5c4 f3f4 c4c3 f4f5 c3c2
+pvfirst f2f4: f2f4 a6a4 b2b4 a4b3 a2b3 e6e4 f4e5 f6e5 c2c4 e5e4 b3b4 d6d4 c4d5 c6d5 b4b5 e4e3 d2e3 d5d4 e3d4
+### SMALL K=7 n=6 rule=draw exit=0 end 2026-12-03 15:19:48
+### SMALL K=7 n=7 rule=loss start 2026-12-03 15:19:48
+board ranks=7
+n=7 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=3445633 (0.1GB) visits=39488564 2.69s (14.7M/s)
+optimal_first_moves: a2a4 b2b4 d2d3 d2d4 f2f4 g2g4
+first_move_values: a2a3=-1 a2a4=+1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=-1 d2d3=+1 d2d4=+1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=+1 g2g3=-1 g2g4=+1
+pv: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 b4c5 d6c5 f2f4 b5b4 d2d3 b4b3 c2b3 c5c4 b3c4 e6e4 f4e5 f6e5 c4c5 e5e4 d3e4 g6g4 c5c6 g4g3 c6c7
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 b4c5 d6c5 f2f4 b5b4 d2d3 b4b3 c2b3 c5c4 b3c4 e6e4 f4e5 f6e5 c4c5 e5e4 d3e4 g6g4 c5c6 g4g3 c6c7
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 c2c4 a5a4 d2d4 a4a3 e2e4 f6f4 e4f5 e6f5 f2f4 g6g4 f4g5 f5f4 g5g6 f4f3 g2f3 c6c5 d4c5 d6c5 g6g7
+pvfirst d2d3: d2d3 a6a4 g2g4 a4a3 b2a3 b6b4 a3b4 c6c4 b4c5 d6c5 g4g5 f6g5 a2a4 c5c4 d3c4 g5g4 a4a5 g4g3 f2g3 e6e4 a5a6 e4e3 a6a7
+pvfirst d2d4: d2d4 a6a4 e2e4 a4a3 b2a3 b6b4 a3b4 c6c4 d4c5 d6c5 b4c5 f6f4 e4f5 e6f5 c5c6 f5f4 c6c7
+pvfirst f2f4: f2f4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 b4c3 d2c3 c6c4 b3c4 d6d4 c4d5 e6d5 f4f5 g6f5 e2e3 d5d4 c3d4 f5f4 e3f4 f6f5 d4d5
+pvfirst g2g4: g2g4 a6a4 b2b4 a4b3 a2b3 b6b4 e2e4 c6c4 b3c4 b4b3 c2b3 d6d4 e4d5 e6d5 c4d5 f6f4 g4f5 g6f5 d5d6 f5f4 d6d7
+### SMALL K=7 n=7 rule=loss exit=0 end 2026-12-03 15:19:55
+### SMALL K=7 n=7 rule=draw start 2026-12-03 15:19:55
+board ranks=7
+n=7 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=13419823 (0.2GB) visits=154348806 9.17s (16.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f4 g2g3 g2g4
+first_move_values: a2a3=0 a2a4=0 b2b3=-1 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0 f2f3=-1 f2f4=0 g2g3=0 g2g4=0
+pv: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 b4c5 d6c5 f2f4 b5b4 d2d3 g6g4 f4g5 f6g5 g2g4 b4b3 c2b3 c5c4 b3c4 e6e4 d3e4
+pvfirst a2a3: a2a3 a6a4 b2b4 c6c4 b4c5 b6c5 c2c4 d6d4 c4d5 e6d5 f2f4 c5c4 e2e3 c4c3 d2c3 g6g4 f4g5 f6g5 g2g4 d5d4 c3d4
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 b4c5 d6c5 f2f4 b5b4 d2d3 g6g4 f4g5 f6g5 g2g4 b4b3 c2b3 c5c4 b3c4 e6e4 d3e4
+pvfirst b2b4: b2b4 c6c4 b4c5 b6c5 a2a4 c5c4 a4a5 d6d4 e2e4 d4e3 d2e3 e6e4 f2f4 e4f3 g2f3 c4c3 e3e4 g6g5 e4e5 f6e5 f3f4 e5f4
+pvfirst c2c3: c2c3 a6a4 b2b4 a4b3 a2b3 b6b4 c3b4 e6e4 b4b5 c6b5 d2d4 e4d3 e2d3 b5b4 f2f4 d6d4 f4f5 g6f5 g2g4 f5g4
+pvfirst c2c4: c2c4 a6a4 b2b4 a4b3 a2b3 b6b4 c4b5 c6b5 d2d4 e6e4 d4e5 d6e5 e2e4 f6f4 e4f5 g6f5 b3b4 e5e4 g2g3 e4e3 f2e3 f5f4 e3f4
+pvfirst d2d3: d2d3 a6a4 c2c4 b6b4 c4b5 c6b5 b2b4 a4b3 a2b3 b5b4 e2e4 d6d4 e4d5 e6d5 f2f4 d5d4 f4f5 g6f5 g2g4 f5g4
+pvfirst d2d4: d2d4 a6a4 c2c4 b6b4 c4b5 c6b5 d4d5 e6d5 e2e3 a4a3 b2a3 d5d4 e3d4 f6f4 d4d5 f4f3 g2f3 g6g4 f3g4 b5b4 a3b4
+pvfirst e2e3: e2e3 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 g6g4 d2d4 g4g3 f2g3 f6f5 c4c5 d6c5 d4c5 e6e4 g3g4 f5g4 g2g3
+pvfirst e2e4: e2e4 a6a4 b2b4 a4b3 a2b3 d6d4 e4d5 e6d5 c2c4 d5d4 c4c5 b6c5 f2f4 d4d3 f4f5 g6f5 g2g4 f5g4 b3b4 c5b4
+pvfirst f2f4: f2f4 a6a4 b2b4 a4b3 a2b3 e6e4 f4e5 f6e5 c2c4 e5e4 g2g4 e4e3 d2e3 d6d5 c4d5 c6d5 g4g5 d5d4 e3d4 b6b4 d4d5
+pvfirst g2g3: g2g3 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 d6d4 c4d5 c6d5 d2d4 e6e4 f2f4 e4e3 f4f5 g6f5 g3g4 f5g4
+pvfirst g2g4: g2g4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 b4c3 d2c3 e6e4 g4g5 f6g5 f2f3 e4f3 e2f3 g5g4 f3g4 g6g5 b3b4 d6d5 b4b5 c6b5 c3c4 b5c4
+### SMALL K=7 n=7 rule=draw exit=0 end 2026-12-03 15:20:08
+### SMALL K=4 n=8 rule=loss start 2026-12-03 15:20:08
+board ranks=4
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.05s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3 e2f3 f2e3 f2g3 g2f3 g2h3 h2g3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1 e2f3=-1 f2e3=-1 f2g3=-1 g2f3=-1 g2h3=-1 h2g3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+pvfirst e2f3: e2f3 e3e1
+pvfirst f2e3: f2e3 f3f1
+pvfirst f2g3: f2g3 f3f1
+pvfirst g2f3: g2f3 g3g1
+pvfirst g2h3: g2h3 g3g1
+pvfirst h2g3: h2g3 h3h1
+### SMALL K=4 n=8 rule=loss exit=0 end 2026-12-03 15:20:19
+### SMALL K=4 n=8 rule=draw start 2026-12-03 15:20:19
+board ranks=4
+n=8 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=0 (0.0GB) visits=1 0.04s (0.0M/s)
+optimal_first_moves: a2b3 b2a3 b2c3 c2b3 c2d3 d2c3 d2e3 e2d3 e2f3 f2e3 f2g3 g2f3 g2h3 h2g3
+first_move_values: a2b3=-1 b2a3=-1 b2c3=-1 c2b3=-1 c2d3=-1 d2c3=-1 d2e3=-1 e2d3=-1 e2f3=-1 f2e3=-1 f2g3=-1 g2f3=-1 g2h3=-1 h2g3=-1
+pv: a2b3 a3a1
+pvfirst a2b3: a2b3 a3a1
+pvfirst b2a3: b2a3 b3b1
+pvfirst b2c3: b2c3 b3b1
+pvfirst c2b3: c2b3 c3c1
+pvfirst c2d3: c2d3 c3c1
+pvfirst d2c3: d2c3 d3d1
+pvfirst d2e3: d2e3 d3d1
+pvfirst e2d3: e2d3 e3e1
+pvfirst e2f3: e2f3 e3e1
+pvfirst f2e3: f2e3 f3f1
+pvfirst f2g3: f2g3 f3f1
+pvfirst g2f3: g2f3 g3g1
+pvfirst g2h3: g2h3 g3g1
+pvfirst h2g3: h2g3 h3h1
+### SMALL K=4 n=8 rule=draw exit=0 end 2026-12-03 15:20:30
+### SMALL K=5 n=8 rule=loss start 2026-12-03 15:20:30
+board ranks=5
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=159 (0.0GB) visits=3485 0.13s (0.0M/s)
+optimal_first_moves: a2a3 c2c3 f2f3 h2h3
+first_move_values: a2a3=+1 b2b3=-1 c2c3=+1 d2d3=-1 e2e3=-1 f2f3=+1 g2g3=-1 h2h3=+1
+pv: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3 g4g3 h2h3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3 g4g3 h2h3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3 f4e3 f2e3 g4g3 h2h3
+pvfirst f2f3: f2f3 e4f3 e2f3 g4f3 g2f3 a4a3 b2a3 b4a3 h2h3 c4c3 d2d3
+pvfirst h2h3: h2h3 g4h3 g2h3 a4a3 b2a3 b4a3 c2c3 d4c3 d2c3 e4e3 f2f3
+### SMALL K=5 n=8 rule=loss exit=0 end 2026-12-03 15:20:39
+### SMALL K=5 n=8 rule=draw start 2026-12-03 15:20:39
+board ranks=5
+n=8 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=359 (0.0GB) visits=6388 0.31s (0.0M/s)
+optimal_first_moves: a2a3 b2b3 c2c3 d2d3 e2e3 f2f3 g2g3 h2h3
+first_move_values: a2a3=0 b2b3=0 c2c3=0 d2d3=0 e2e3=0 f2f3=0 g2g3=0 h2h3=0
+pv: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3 g4g3 h2g3 h4g3
+pvfirst a2a3: a2a3 b4a3 b2a3 c4c3 d2c3 d4c3 e2e3 f4e3 f2e3 g4g3 h2g3 h4g3
+pvfirst b2b3: b2b3 a4b3 a2b3 c4b3 c2b3 d4d3 e2d3 e4d3 f2f3 g4f3 g2f3 h4h3
+pvfirst c2c3: c2c3 b4c3 b2c3 d4c3 d2c3 a4a3 e2e3 f4e3 f2e3 g4g3 h2g3 h4g3
+pvfirst d2d3: d2d3 c4d3 c2d3 e4d3 e2d3 a4a3 b2a3 b4a3 f2f3 g4f3 g2f3 h4h3
+pvfirst e2e3: e2e3 d4e3 d2e3 f4e3 f2e3 a4a3 b2a3 b4a3 c2c3 g4g3 h2g3 h4g3
+pvfirst f2f3: f2f3 e4f3 e2f3 g4f3 g2f3 a4a3 b2a3 b4a3 c2c3 d4c3 d2c3 h4h3
+pvfirst g2g3: g2g3 f4g3 f2g3 h4g3 h2g3 a4a3 b2a3 b4a3 c2c3 d4c3 d2c3 e4e3
+pvfirst h2h3: h2h3 g4h3 g2h3 a4a3 b2a3 b4a3 c2c3 d4c3 d2c3 e4e3 f2e3 f4e3
+### SMALL K=5 n=8 rule=draw exit=0 end 2026-12-03 15:20:50
+### SMALL K=6 n=8 rule=loss start 2026-12-03 15:20:50
+board ranks=6
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=-1 (BLACK wins) stored=611420 (0.0GB) visits=8372565 0.84s (10.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 f2f4 g2g3 g2g4 h2h3 h2h4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1 g2g3=-1 g2g4=-1 h2h3=-1 h2h4=-1
+pv: a2a4 b5a4 b2b4 a4b3 c2b3 e5e3 d2e3 c5c3 b3c4 d5c4 f2f4 g5f4 e3f4 c4c3 e2e4 c3c2 e4f5 c2c1
+pvfirst a2a3: a2a3 c5c4 b2b4 a5b4 a3b4 d5d4 e2e4 d4e3 d2e3 c4c3 f2f4 e5f4 e3f4 g5f4 g2g4 f5g4 h2h4 g4h3
+pvfirst a2a4: a2a4 b5a4 b2b4 a4b3 c2b3 e5e3 d2e3 c5c3 b3c4 d5c4 f2f4 g5f4 e3f4 c4c3 e2e4 c3c2 e4f5 c2c1
+pvfirst b2b3: b2b3 b5b4 a2a4 b4a3 c2c4 d5c4 b3c4 a3a2 d2d4 c5d4 c4c5 a2a1
+pvfirst b2b4: b2b4 a5b4 a2a4 b4a3 c2c4 b5c4 d2d4 c4d3 e2d3 a3a2 f2f4 e5f4 g2g4 f4g3 h2g3 a2a1
+pvfirst c2c3: c2c3 c5c4 a2a4 b5a4 b2b4 c4b3 d2d4 e5d4 c3d4 b3b2 e2e4 d5e4 d4d5 b2b1
+pvfirst c2c4: c2c4 b5c4 a2a4 c4c3 b2c3 f5f4 d2d4 c5d4 c3d4 e5d4 e2e4 f4e3 f2e3 d4e3 g2g4 h5g4 h2h4 g4h3
+pvfirst d2d3: d2d3 b5b4 a2a4 b4a3 b2a3 c5c3 d3c4 d5c4 e2e4 f5e4 f2f4 e4f3 g2f3 c4c3 h2h4 g5h4 a3a4 h4h3 f3f4 e5f4
+pvfirst d2d4: d2d4 c5d4 a2a4 b5a4 b2b4 a4b3 c2b3 d4d3 e2d3 f5f3 g2f3 h5h3 b3b4 a5b4 d3d4 e5d4 f3f4 g5f4 f2f3 b4b3
+pvfirst e2e3: e2e3 g5g4 a2a4 b5a4 b2b4 a4b3 c2b3 g4g3 f2g3 c5c4 b3c4 d5c4 d2d4 c4d3 h2h4 d3d2 e3e4 f5e4 g3g4 h5g4 h4h5 d2d1
+pvfirst e2e4: e2e4 d5e4 a2a4 b5a4 b2b4 a4b3 c2b3 e4e3 d2e3 g5g4 f2f4 g4f3 g2f3 h5h3 b3b4 a5b4 e3e4 f5e4 f3e4 b4b3
+pvfirst f2f3: f2f3 f5f4 a2a4 b5a4 b2b4 a4b3 c2b3 g5g3 f3g4 h5g4 d2d4 c5d4 e2e4 f4e3 h2h4 g4h3 g2h3 e3e2 b3b4 a5b4 h3h4 e2e1
+pvfirst f2f4: f2f4 e5f4 a2a4 b5a4 b2b4 a4b3 c2b3 f4f3 e2f3 d5d3 g2g4 f5g4 f3g4 h5g4 h2h4 g4h3 b3b4 a5b4
+pvfirst g2g3: g2g3 g5g4 a2a4 b5a4 b2b4 a4b3 c2b3 d5d3 e2d3 e5e4 d3e4 f5e4 d2d4 e4d3 f2f4 g4f3 h2h4 d3d2 b3b4 a5b4 g3g4 h5g4 h4h5 d2d1
+pvfirst g2g4: g2g4 f5g4 a2a4 b5a4 b2b4 a4b3 c2b3 g4g3 f2g3 h5h3 g3h4 g5h4 d2d4 c5d4 e2e4 d4e3 b3b4 a5b4 h2h3 e3e2
+pvfirst h2h3: h2h3 f5f4 a2a4 b5a4 b2b4 a4b3 c2b3 g5g3 h3g4 h5g4 d2d4 c5d4 e2e4 f4e3 f2e3 d4e3 b3b4 a5b4 g2g3 e3e2
+pvfirst h2h4: h2h4 g5h4 a2a4 b5a4 b2b4 a4b3 c2b3 h4h3 g2h3 e5e3 d2e3 c5c3 b3c4 d5c4 f2f4 c4c3 e3e4 c3c2 e4f5 c2c1
+### SMALL K=6 n=8 rule=loss exit=0 end 2026-12-03 15:21:02
+### SMALL K=6 n=8 rule=draw start 2026-12-03 15:21:02
+board ranks=6
+n=8 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=3386745 (0.1GB) visits=41366928 2.22s (18.7M/s)
+optimal_first_moves: a2a3 c2c3 d2d3 e2e3 f2f3 h2h3
+first_move_values: a2a3=0 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=0 c2c4=-1 d2d3=0 d2d4=-1 e2e3=0 e2e4=-1 f2f3=0 f2f4=-1 g2g3=-1 g2g4=-1 h2h3=0 h2h4=-1
+pv: a2a3 a5a4 b2b3 c5c4 b3a4 b5a4 c2c3 d5d4 e2e3 d4c3 d2c3 f5f3 e3f4 e5f4 h2h4 g5h4 f2f3 h4h3 g2h3 h5h4
+pvfirst a2a3: a2a3 a5a4 b2b3 c5c4 b3a4 b5a4 c2c3 d5d4 e2e3 d4c3 d2c3 f5f3 e3f4 e5f4 h2h4 g5h4 f2f3 h4h3 g2h3 h5h4
+pvfirst c2c3: c2c3 a5a4 b2b4 a4b3 a2b3 b5b4 c3b4 c5b4 d2d4 e5d4 f2f3 d4d3 e2d3 g5g3 h2g3 d5d4 f3f4 h5h3 g3h4
+pvfirst d2d3: d2d3 a5a4 a2a3 b5b4 c2c4 b4c3 b2c3 d5d4 c3d4 c5d4 h2h4 g5h4 e2e3 h4h3 g2h3 f5f3 e3d4 e5d4 h3h4
+pvfirst e2e3: e2e3 a5a4 a2a3 b5b4 f2f3 b4a3 b2a3 d5d4 e3d4 e5d4 c2c4 d4c3 d2c3 g5g3 h2g3 c5c4 f3f4 h5h3 g3h4
+pvfirst f2f3: f2f3 a5a4 g2g4 f5g4 f3g4 h5g4 b2b3 a4b3 a2b3 g4g3 h2g3 e5e3 d2e3 c5c3 b3c4 b5c4 e3e4 d5e4 g3g4 c4c3 e2e3
+pvfirst h2h3: h2h3 a5a4 a2a3 b5b4 c2c3 b4a3 b2a3 c5c4 d2d3 e5e4 d3c4 d5c4 e2e3 f5f4 g2g4 f4g3 f2g3 g5g4 h3g4 h5g4
+### SMALL K=6 n=8 rule=draw exit=0 end 2026-12-03 15:21:14
+### SMALL K=7 n=8 rule=loss start 2026-12-03 15:21:14
+board ranks=7
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=1 (WHITE wins) stored=49766721 (0.8GB) visits=582141469 31.68s (18.4M/s)
+optimal_first_moves: a2a4 b2b4 c2c3 f2f3 g2g4 h2h4
+first_move_values: a2a3=-1 a2a4=+1 b2b3=-1 b2b4=+1 c2c3=+1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=+1 f2f4=-1 g2g3=-1 g2g4=+1 h2h3=-1 h2h4=+1
+pv: a2a4 b6b4 a4b5 a6b5 f2f4 b5b4 e2e4 b4b3 c2b3 c6c4 b3c4 d6d4 e4d5 e6d5 c4d5 g6g4 f4g5 f6g5 d5d6 g5g4 d6d7
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 f2f4 b5b4 e2e4 b4b3 c2b3 c6c4 b3c4 d6d4 e4d5 e6d5 c4d5 g6g4 f4g5 f6g5 d5d6 g5g4 d6d7
+pvfirst b2b4: b2b4 a6a4 b4a5 b6a5 c2c4 a5a4 d2d4 a4a3 e2e4 f6f4 e4f5 e6f5 h2h3 f5f4 h3h4 f4f3 g2f3 g6g4 h4g5 h6g5 c4c5 d6c5 d4c5 g5g4 f3g4
+pvfirst c2c3: c2c3 a6a4 b2b4 a4b3 a2b3 b6b4 c3b4 c6c4 b4c5 d6c5 d2d4 c5d4 f2f4 d4d3 e2d3 e6e4 f4e5 f6e5 g2g4 e5e4 d3e4 h6h4 g4h5 g6h5 e4e5 h5h4 e5e6 h4h3 e6e7
+pvfirst f2f3: f2f3 a6a4 e2e3 a4a3 b2a3 b6b4 a3b4 c6c4 b4c5 d6c5 a2a4 c5c4 a4a5 c4c3 d2c3 e6e4 f3e4 f6f4 e4f5 g6f5 a5a6 f5f4 e3f4 h6h4 a6a7
+pvfirst g2g4: g2g4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 b4c3 d2c3 c6c4 b3c4 d6d4 c4d5 e6d5 g4g5 f6g5 e2e4 d5e4 c3c4 e4e3 f2e3 g5g4 c4c5 g4g3 h2g3 g6g4 c5c6 h6h4 g3h4 g4g3 c6c7
+pvfirst h2h4: h2h4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 b4c3 d2c3 c6c4 b3c4 d6d4 c4d5 e6d5 h4h5 g6h5 e2e4 d5e4 c3c4 e4e3 f2e3 h5h4 c4c5 h4h3 g2h3 f6f4 e3f4 h6h4 c5c6
+### SMALL K=7 n=8 rule=loss exit=0 end 2026-12-03 15:21:58
+### SMALL K=7 n=8 rule=draw start 2026-12-03 15:21:58
+board ranks=7
+n=8 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=24 value=0 (DRAW) stored=221032741 (3.5GB) visits=2546424749 158.66s (16.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 f2f4 g2g4 h2h3 h2h4
+first_move_values: a2a3=0 a2a4=0 b2b3=-1 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0 f2f3=0 f2f4=0 g2g3=-1 g2g4=0 h2h3=0 h2h4=0
+pv: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 d2d4 c4d3 c2d3 d6d4 e2e4 d4e3 f2e3 g6g4 h2h4 g4h3 g2h3 h6h4 d3d4 f6f5 d4d5 e6d5 e3e4 d5e4
+pvfirst a2a3: a2a3 a6a4 b2b4 a4b3 c2b3 d6d4 e2e4 d4e3 d2e3 g6g4 f2f4 e6e4 f4e5 f6e5 h2h4 g4h3 g2h3 e5e4 a3a4 c6c5 a4a5 b6a5 b3b4 a5b4 h3h4 b4b3 h4h5 b3b2
+pvfirst a2a4: a2a4 b6b4 a4b5 a6b5 b2b4 c6c4 d2d4 c4d3 c2d3 d6d4 e2e4 d4e3 f2e3 g6g4 h2h4 g4h3 g2h3 h6h4 d3d4 f6f5 d4d5 e6d5 e3e4 d5e4
+pvfirst b2b4: b2b4 c6c4 b4c5 b6c5 a2a4 c5c4 d2d4 c4d3 c2d3 d6d4 e2e4 d4e3 f2e3 g6g4 a4a5 h6h4 d3d4 f6f5 d4d5 e6d5 g2g3 h4h3 e3e4 d5e4
+pvfirst c2c3: c2c3 a6a4 b2b4 a4b3 a2b3 e6e4 d2d4 e4d3 e2d3 b6b4 c3b4 g6g4 b4b5 c6b5 f2f4 g4f3 g2f3 b5b4 h2h4 d6d4 h4h5 f6f4
+pvfirst c2c4: c2c4 a6a4 b2b4 a4b3 a2b3 d6d4 c4d5 c6d5 d2d4 e6e4 f2f4 e4f3 e2f3 f6f4 g2g4 f4g3 h2g3 b6b4 f3f4 h6h5 f4f5 g6f5 g3g4 f5g4
+pvfirst d2d3: d2d3 a6a4 c2c4 b6b4 c4b5 c6b5 b2b4 a4b3 a2b3 b5b4 e2e4 f6f4 e4f5 e6f5 f2f4 g6g4 h2h4 g4h3 g2h3 d6d4 h3h4 h6h5
+pvfirst d2d4: d2d4 a6a4 c2c4 e6e4 d4e5 d6e5 b2b4 a4b3 a2b3 e5e4 c4c5 b6c5 f2f4 e4f3 e2f3 c5c4 b3c4 f6f4 g2g4 f4g3 h2g3 c6c5 f3f4 h6h5 f4f5 g6f5 g3g4 f5g4
+pvfirst e2e3: e2e3 a6a4 d2d4 b6b4 c2c4 b4c3 b2c3 a4a3 f2f4 c6c4 d4c5 d6c5 g2g4 c5c4 f4f5 e6f5 g4f5 g6f5 h2h4 f5f4 e3f4 f6f5 h4h5
+pvfirst e2e4: e2e4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 f6f4 e4f5 e6f5 f2f4 g6g4 f4g5 h6g5 d2d4 f5f4 h2h3 f4f3 g2f3 c6c5 d4d5 g5g4 f3g4
+pvfirst f2f3: f2f3 a6a4 b2b4 a4b3 a2b3 d6d4 c2c4 d4c3 d2c3 f6f5 e2e4 f5e4 f3e4 b6b4 c3b4 g6g4 b4b5 c6b5 e4e5 g4g3 h2g3 h6h4 g3h4 b5b4 h4h5
+pvfirst f2f4: f2f4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 e6e4 f4e5 f6e5 c4c5 d6c5 d2d3 c5c4 d3c4 e5e4 c4c5 e4e3 g2g4 h6h4 g4h5 g6h5 h2h4
+pvfirst g2g4: g2g4 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 d6d4 c4d5 c6d5 d2d4 e6e4 d4e5 f6e5 h2h4 d5d4 f2f3 d4d3 e2d3 g6g5 h4h5 e5e4 d3e4
+pvfirst h2h3: h2h3 a6a4 b2b4 a4b3 a2b3 b6b4 c2c4 b4c3 d2c3 f6f4 e2e4 f4e3 f2e3 d6d5 g2g4 h6h4 g4h5 g6h5 b3b4 h5h4 b4b5 c6b5 c3c4 b5c4 e3e4 d5e4
+pvfirst h2h4: h2h4 a6a4 b2b4 a4b3 a2b3 d6d4 c2c4 d4c3 d2c3 b6b4 c3b4 f6f4 b4b5 c6b5 h4h5 g6h5 g2g3 f4g3 f2g3 b5b4 e2e4 h5h4 g3h4 e6e5 h4h5
+### SMALL K=7 n=8 rule=draw exit=0 end 2026-12-03 15:24:51

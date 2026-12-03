@@ -1,0 +1,210 @@
+### SOLVE n=1 rule=loss minsub=16 
+n=1 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=0 (0.0GB) visits=7 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4
+first_move_values: a2a3=-1 a2a4=-1
+pv: a2a4 a7a5
+### SOLVE n=2 rule=loss minsub=16 
+n=2 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=2 (0.0GB) visits=130 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1
+pv: a2a4 a7a5 b2b4 a5b4 a4a5 b4b3 a5a6 b7a6
+### SOLVE n=3 rule=loss minsub=16 
+n=3 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=177 (0.0GB) visits=2792 0.00s (0.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1
+pv: a2a4 a7a5 b2b4 a5b4 a4a5 b4b3 c2b3 c7c5 a5a6 b7a6 b3b4 c5b4
+### SOLVE n=4 rule=loss minsub=16 
+n=4 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=5288 (0.0GB) visits=66005 0.01s (12.2M/s)
+optimal_first_moves: b2b4 c2c4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1
+pv: b2b4 a7a5 b4a5 b7b5 a5b6 c7b6 a2a4 b6b5 a4b5 d7d5 b5b6 d5d4 b6b7 d4d3 c2d3
+### SOLVE n=5 rule=loss minsub=16 
+n=5 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=133171 (0.0GB) visits=1493864 0.11s (13.5M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1
+pv: a2a4 c7c5 a4a5 c5c4 a5a6 b7a6 b2b4 c4b3 c2b3 a6a5 d2d4 a5a4 b3a4 d7d5 a4a5 a7a6 e2e4 d5e4 d4d5 e4e3 d5d6 e7d6
+### SOLVE n=6 rule=loss minsub=16 
+n=6 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=3006355 (0.0GB) visits=33808855 2.19s (15.4M/s)
+optimal_first_moves: c2c4 d2d4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=+1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1
+pv: c2c4 a7a5 c4c5 a5a4 d2d4 a4a3 b2a3 b7b5 c5b6 c7b6 d4d5 b6b5 d5d6 e7d6 e2e4 b5b4 a3b4 d6d5 e4d5 f7f5 d5d6 f5f4 b4b5 f4f3 b5b6
+### SOLVE n=7 rule=loss minsub=16 
+n=7 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=68897637 (1.1GB) visits=780514368 47.99s (16.3M/s)
+optimal_first_moves: c2c4 e2e4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=+1 f2f3=-1 f2f4=-1 g2g3=-1 g2g4=-1
+pv: c2c4 a7a5 d2d4 a5a4 b2b4 a4b3 a2b3 b7b5 c4b5 c7c5 b5c6 d7c6 d4d5 c6d5 f2f4 d5d4 f4f5 d4d3 e2d3 e7e5 f5e6 f7e6 g2g4 e6e5 g4g5 e5e4 d3e4 g7g6 e4e5
+### SOLVE n=1 rule=draw minsub=16 
+n=1 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=0 (0.0GB) visits=6 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4
+first_move_values: a2a3=0 a2a4=0
+pv: a2a4 a7a5
+### SOLVE n=2 rule=draw minsub=16 
+n=2 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=7 (0.0GB) visits=257 0.00s (0.1M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1
+pv: a2a4 a7a5 b2b4 a5b4 a4a5 b4b3 a5a6 b7a6
+### SOLVE n=3 rule=draw minsub=16 
+n=3 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=488 (0.0GB) visits=6709 0.00s (1.9M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 c2c3 c2c4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=-1 c2c3=0 c2c4=0
+pv: a2a4 a7a5 c2c3 b7b6 b2b4 c7c5 b4a5 b6a5 c3c4
+### SOLVE n=4 rule=draw minsub=16 
+n=4 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=14120 (0.0GB) visits=178836 0.01s (16.0M/s)
+optimal_first_moves: b2b4 c2c4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1
+pv: b2b4 a7a5 b4a5 b7b5 a5b6 c7b6 a2a4 b6b5 a4b5 d7d5 b5b6 d5d4 b6b7 d4d3 c2d3
+### SOLVE n=5 rule=draw minsub=16 
+n=5 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=379157 (0.0GB) visits=4456023 0.23s (19.7M/s)
+optimal_first_moves: b2b4 d2d4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=0 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=0 e2e3=-1 e2e4=-1
+pv: b2b4 d7d5 b4b5 d5d4 a2a4 a7a5 b5a6 b7a6 a4a5 d4d3 c2d3 c7c5 e2e4 c5c4 d3c4 e7e5 c4c5
+### SOLVE n=6 rule=draw minsub=16 
+n=6 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=9611133 (0.2GB) visits=110668455 6.26s (17.7M/s)
+optimal_first_moves: c2c4 d2d4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=+1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1
+pv: c2c4 a7a5 d2d4 a5a4 b2b4 a4b3 a2b3 b7b5 c4b5 c7c5 b5c6 d7c6 d4d5 c6d5 f2f4 d5d4 f4f5 d4d3 e2d3 e7e5 f5e6 f7e6 b3b4 e6e5 b4b5 e5e4 d3e4
+### SOLVE n=7 rule=draw minsub=16 
+n=7 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=240496523 (3.8GB) visits=2747598128 152.15s (18.1M/s)
+optimal_first_moves: a2a4 c2c4 d2d3 e2e4 g2g4
+first_move_values: a2a3=-1 a2a4=0 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=0 d2d3=0 d2d4=-1 e2e3=-1 e2e4=0 f2f3=-1 f2f4=-1 g2g3=-1 g2g4=0
+pv: a2a4 c7c5 e2e4 e7e5 a4a5 c5c4 g2g3 b7b6 a5b6 a7b6 f2f4 f7f5 e4f5 e5f4 g3f4 b6b5 f5f6 g7f6 f4f5 c4c3 b2c3 d7d5 d2d4 b5b4 c3b4
+### SOLVE n=1 rule=loss minsub=16 --noep
+n=1 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=0 (0.0GB) visits=7 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4
+first_move_values: a2a3=-1 a2a4=-1
+pv: a2a4 a7a5
+### SOLVE n=2 rule=loss minsub=16 --noep
+n=2 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=2 (0.0GB) visits=130 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1
+pv: a2a4 a7a5 b2b4 a5b4 a4a5 b4b3 a5a6 b7a6
+### SOLVE n=3 rule=loss minsub=16 --noep
+n=3 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=188 (0.0GB) visits=2993 0.00s (0.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1
+pv: a2a4 a7a5 b2b4 a5b4 a4a5 b4b3 c2b3 c7c5 a5a6 b7a6 b3b4 c5b4
+### SOLVE n=4 rule=loss minsub=16 --noep
+n=4 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=5730 (0.0GB) visits=70329 0.01s (13.6M/s)
+optimal_first_moves: b2b4 c2c4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1
+pv: b2b4 a7a5 b4a5 b7b5 a5a6 b5b4 a6a7 b4b3 a2b3 c7c5 a7a8
+### SOLVE n=5 rule=loss minsub=16 --noep
+n=5 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=148093 (0.0GB) visits=1660072 0.11s (14.6M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1
+pv: a2a4 c7c5 a4a5 c5c4 a5a6 b7a6 b2b4 c4c3 d2c3 d7d5 b4b5 a6b5 e2e4 d5e4 c3c4 b5c4 c2c3 e4e3
+### SOLVE n=6 rule=loss minsub=16 --noep
+n=6 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=3483683 (0.1GB) visits=38826405 1.81s (21.4M/s)
+optimal_first_moves: c2c4 d2d4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=+1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1
+pv: c2c4 a7a5 b2b3 a5a4 b3a4 b7b5 a4b5 c7c5 b5b6 d7d5 c4d5 c5c4 b6b7 c4c3 d2c3 e7e5 b7b8
+### SOLVE n=7 rule=loss minsub=16 --noep
+n=7 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=79021596 (1.3GB) visits=903800501 58.84s (15.4M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 f2f4 g2g3 g2g4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1 g2g3=-1 g2g4=-1
+pv: a2a4 f7f5 a4a5 d7d5 a5a6 b7a6 b2b4 d5d4 b4b5 a6b5 c2c4 b5c4 e2e4 f5e4 f2f4 c4c3 d2c3 d4c3 f4f5 c3c2 f5f6 e7f6 g2g4 c2c1
+### SOLVE n=1 rule=draw minsub=16 --noep
+n=1 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=0 (0.0GB) visits=6 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4
+first_move_values: a2a3=0 a2a4=0
+pv: a2a4 a7a5
+### SOLVE n=2 rule=draw minsub=16 --noep
+n=2 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=-1 (BLACK wins) stored=7 (0.0GB) visits=266 0.00s (0.1M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1
+pv: a2a4 a7a5 b2b4 a5b4 a4a5 b4b3 a5a6 b7a6
+### SOLVE n=3 rule=draw minsub=16 --noep
+n=3 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=492 (0.0GB) visits=6582 0.00s (1.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 c2c3 c2c4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=-1 c2c3=0 c2c4=0
+pv: a2a4 a7a5 c2c3 b7b6 b2b4 c7c5 b4a5 b6a5 c3c4
+### SOLVE n=4 rule=draw minsub=16 --noep
+n=4 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=14985 (0.0GB) visits=180661 0.01s (21.8M/s)
+optimal_first_moves: a2a3 b2b3 b2b4 c2c3 c2c4 d2d3
+first_move_values: a2a3=0 a2a4=-1 b2b3=0 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=-1
+pv: b2b4 d7d5 b4b5 d5d4 b5b6 a7b6 a2a4 d4d3 c2d3 b6b5 a4b5 c7c5 b5b6 c5c4 d3c4
+### SOLVE n=5 rule=draw minsub=16 --noep
+n=5 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=405846 (0.0GB) visits=4645993 0.28s (16.7M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0
+pv: a2a4 c7c5 b2b3 d7d5 a4a5 c5c4 a5a6 b7a6 b3b4 c4c3 d2c3 a6a5 b4a5 e7e5 a5a6 d5d4 c3d4 e5d4 c2c4 d4d3 e2d3
+### SOLVE n=6 rule=draw minsub=16 --noep
+n=6 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=10726949 (0.2GB) visits=119170106 7.07s (16.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 c2c3 c2c4 d2d3 d2d4 e2e3 f2f3 f2f4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=-1 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=-1 f2f3=0 f2f4=0
+pv: a2a4 a7a5 f2f4 d7d5 f4f5 d5d4 c2c3 d4c3 d2c3 e7e5 f5f6 e5e4 b2b4 a5b4 c3b4 e4e3 a4a5 c7c6 a5a6 b7a6 b4b5 a6b5
+### SOLVE n=7 rule=draw minsub=16 --noep
+n=7 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=273773851 (4.4GB) visits=3034635425 165.08s (18.4M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 g2g3 g2g4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=-1 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0 f2f3=0 f2f4=-1 g2g3=0 g2g4=0
+pv: a2a4 a7a5 d2d4 f7f5 d4d5 f5f4 g2g4 g7g5 e2e4 f4f3 e4e5 e7e6 d5e6 d7e6 c2c3 b7b6 b2b4 c7c5 b4a5 b6a5 c3c4
+### SOLVE n=1 rule=loss minsub=16 --pass
+n=1 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=3 (0.0GB) visits=90 0.00s (0.0M/s)
+optimal_first_moves: pass
+first_move_values: a2a3=-1 a2a4=-1 pass=+1
+pv: pass a7a5 pass a5a4 pass a4a3 pass
+### SOLVE n=2 rule=loss minsub=16 --pass
+n=2 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=45 (0.0GB) visits=535 0.00s (0.2M/s)
+optimal_first_moves: pass
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=-1 pass=+1
+pv: pass a7a5 pass a5a4 pass a4a3 b2a3 pass a3a4 pass a4a5 pass a5a6 b7a6 pass a6a5 pass a5a4 pass a4a3 pass
+### SOLVE n=3 rule=loss minsub=16 --pass
+n=3 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=1385 (0.0GB) visits=18332 0.00s (4.0M/s)
+optimal_first_moves: b2b3 b2b4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=+1 b2b4=+1 c2c3=-1 c2c4=-1 pass=-1
+pv: b2b4 pass b4b5 pass a2a4 pass a4a5 pass c2c4 pass c4c5 pass b5b6 a7b6 c5c6 b6a5 c6b7 pass b7b8
+### SOLVE n=4 rule=loss minsub=16 --pass
+n=4 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=26324 (0.0GB) visits=349227 0.02s (17.6M/s)
+optimal_first_moves: a2a3 b2b3 b2b4 c2c3 c2c4 d2d3
+first_move_values: a2a3=+1 a2a4=-1 b2b3=+1 b2b4=+1 c2c3=+1 c2c4=+1 d2d3=+1 d2d4=-1 pass=-1
+pv: b2b4 pass b4b5 pass a2a4 pass a4a5 pass c2c4 pass c4c5 pass d2d4 pass d4d5 pass a5a6 b7a6 b5b6 a7b6 d5d6 b6c5 d6c7 pass c7c8
+### SOLVE n=5 rule=loss minsub=16 --pass
+n=5 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=549046 (0.0GB) visits=6832399 0.40s (16.9M/s)
+optimal_first_moves: b2b3 b2b4 d2d3 d2d4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=+1 b2b4=+1 c2c3=-1 c2c4=-1 d2d3=+1 d2d4=+1 e2e3=-1 e2e4=-1 pass=-1
+pv: b2b4 pass b4b5 pass a2a4 pass a4a5 pass c2c4 pass c4c5 pass a5a6 b7a6 b5a6 pass d2d4 pass d4d5 pass e2e4 pass e4e5 pass d5d6 c7d6 e5e6 d6c5 e6d7 pass d7d8
+### SOLVE n=6 rule=loss minsub=16 --pass
+n=6 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=11849485 (0.2GB) visits=139744870 8.94s (15.6M/s)
+optimal_first_moves: b2b3 b2b4 c2c4 d2d4 e2e3 e2e4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=+1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=+1 e2e3=+1 e2e4=+1 f2f3=-1 f2f4=-1 pass=-1
+pv: b2b4 pass a2a4 pass c2c4 pass a4a5 pass c4c5 pass b4b5 pass d2d4 pass a5a6 b7a6 b5a6 pass d4d5 pass e2e4 pass e4e5 pass f2f4 pass f4f5 pass c5c6 d7c6 d5d6 c7d6 f5f6 d6e5 f6e7 pass e7e8
+### SOLVE n=7 rule=loss minsub=16 --pass
+n=7 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=247582897 (4.0GB) visits=3000771350 170.42s (17.6M/s)
+optimal_first_moves: b2b4 d2d4 f2f4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=+1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=+1 g2g3=-1 g2g4=-1 pass=-1
+pv: b2b4 pass a2a4 pass a4a5 pass b4b5 pass c2c4 pass c4c5 pass d2d4 pass d4d5 pass a5a6 b7a6 b5a6 pass e2e4 pass e4e5 pass c5c6 d7c6 d5c6 pass f2f4 pass f4f5 pass g2g4 pass g4g5 pass f5f6 e7f6 g5g6 f6e5 g6f7 pass f7f8
+### SOLVE n=1 rule=draw minsub=16 --pass
+n=1 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=1 (0.0GB) visits=84 0.00s (0.0M/s)
+optimal_first_moves: a2a3 a2a4 pass
+first_move_values: a2a3=0 a2a4=0 pass=0
+pv: a2a4 pass a4a5 pass a5a6 pass
+### SOLVE n=2 rule=draw minsub=16 --pass
+n=2 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=67 (0.0GB) visits=1267 0.00s (0.3M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 pass
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 pass=0
+pv: a2a4 pass a4a5 pass a5a6 b7a6 pass a6a5 pass a5a4 pass a4a3 b2a3 pass a3a4 pass a4a5 pass a5a6 pass
+### SOLVE n=3 rule=draw minsub=16 --pass
+n=3 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=2307 (0.0GB) visits=32331 0.00s (8.3M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 pass
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=0 c2c4=0 pass=0
+pv: a2a4 pass a4a5 pass b2b4 pass a5a6 b7a6 pass a6a5 b4a5 pass a5a6 pass c2c4 pass c4c5 pass c5c6 pass
+### SOLVE n=4 rule=draw minsub=16 --pass
+n=4 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=58048 (0.0GB) visits=760768 0.03s (25.2M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 pass
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 pass=0
+pv: a2a4 pass a4a5 pass b2b4 pass b4b5 pass a5a6 b7a6 b5a6 pass c2c4 pass c4c5 pass c5c6 d7c6 pass c6c5 pass c5c4 pass c4c3 d2c3 pass c3c4 pass c4c5 pass c5c6 pass
+### SOLVE n=5 rule=draw minsub=16 --pass
+n=5 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=1380123 (0.0GB) visits=16766056 0.96s (17.5M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 pass
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0 pass=0
+pv: a2a4 pass a4a5 pass b2b4 pass b4b5 pass a5a6 b7a6 b5a6 pass c2c4 pass c4c5 pass d2d4 pass c5c6 d7c6 pass c6c5 d4c5 pass c5c6 pass e2e4 pass e4e5 pass e5e6 pass
+### SOLVE n=6 rule=draw minsub=16 --pass
+n=6 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=32963557 (0.5GB) visits=382701448 20.33s (18.8M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 f2f4 pass
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0 f2f3=0 f2f4=0 pass=0
+pv: a2a4 pass a4a5 pass b2b4 pass b4b5 pass a5a6 b7a6 b5a6 pass c2c4 pass c4c5 pass d2d4 pass d4d5 pass c5c6 d7c6 d5c6 pass e2e4 pass e4e5 pass e5e6 f7e6 pass e6e5 pass e5e4 pass e4e3 f2e3 pass e3e4 pass e4e5 pass e5e6 pass
+### SOLVE n=7 rule=draw minsub=16 --pass
+n=7 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=0 (DRAW) stored=789656770 (12.6GB) visits=9507218035 574.45s (16.6M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c3 c2c4 d2d3 d2d4 e2e3 e2e4 f2f3 f2f4 g2g3 g2g4 pass
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=0 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0 f2f3=0 f2f4=0 g2g3=0 g2g4=0 pass=0
+pv: a2a4 pass a4a5 pass b2b4 pass b4b5 pass a5a6 b7a6 b5a6 pass c2c4 pass c4c5 pass d2d4 pass d4d5 pass c5c6 d7c6 d5c6 pass e2e4 pass e4e5 pass f2f4 pass e5e6 f7e6 pass e6e5 f4e5 pass e5e6 pass g2g4 pass g4g5 pass g5g6 pass

@@ -1,0 +1,67 @@
+
+\revstart
+\section{Complexity}\label{sec:complexity}
+
+We report the two measures used by Allis \citeyear{allis1994}: the
+\emph{state-space complexity}, the number of legal positions reachable from the
+starting position, and the \emph{game-tree complexity}, estimated in the usual
+way as $b^{d}$ with $b$ the average branching factor and $d$ the average game
+length in plies. Table~\ref{tab:complexity} gives both for each $n$.
+
+\begin{table*}
+\centering
+\revcolor
+\begin{tabular}{r r r r r r r r r}
+\toprule
+ & \multicolumn{3}{c}{reachable positions} & \multicolumn{3}{c}{random games} & \multicolumn{2}{c}{longest game (plies)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-9}
+$n$ & all & up to symmetry & upper bound & $b$ & $d$ & $\log_{10} b^{d}$ & exact & $10n+1$ \\
+\midrule
+1 & 10 & 8 & 60 & 1.7 & 3.0 & 0.7 & 4 & 11 \\
+2 & 586 & 181 & $8.8\times10^{3}$ & 2.4 & 9.8 & 3.8 & 17 & 21 \\
+3 & \num{25993} & \num{7533} & $1.2\times10^{6}$ & 3.5 & 14.2 & 7.7 & 28 & 31 \\
+4 & \num{1160054} & \num{316153} & $1.7\times10^{8}$ & 4.6 & 18.7 & 12.4 & 38 & 41 \\
+5 & \num{48221565} & \num{12766123} & $2.5\times10^{10}$ & 5.7 & 22.9 & 17.4 & 47 & 51 \\
+6 & $\approx 1.9\times10^{9}$ & \num{498984874} & $3.9\times10^{12}$ & 6.9 & 26.8 & 22.5 & 57 & 61 \\
+7 & $\approx 7\times10^{10}$ & $\approx 2\times10^{10}$ & $6.1\times10^{14}$ & 8.2 & 30.5 & 27.8 & $\ge 61$ & 71 \\
+8 & $\approx 2.5\times10^{12}$ & $\approx 7\times10^{11}$ & $9.8\times10^{16}$ & 9.4 & 34.1 & 33.2 & $\ge 65$ & 81 \\
+\bottomrule
+\end{tabular}
+\caption{Complexity of the $n$-pawn game. ``Reachable positions'' counts the
+positions reachable from the start with all pawns on ranks 2--7, including
+those in which the game has ended by capture of the last pawn or for lack of a
+move; the position after a touchdown is not counted. Counts without
+``$\approx$'' are exact, obtained by enumeration; ``up to symmetry'' counts
+orbits under the group of Section~\ref{sec:sym}. Entries with ``$\approx$'' are
+extrapolations (see text). The upper bound counts all placements of between $1$ and $n$ pawns per side on the $6n$ squares, with either side to move. $b$ and $d$ are
+the mean number of legal moves and the mean game length over $2\times10^{6}$
+uniformly random games. The longest game is exact for $n\le6$; for $n=7,8$ a lower
+bound is given (Section~\ref{sec:structure}).}
+\label{tab:complexity}
+\end{table*}
+
+For $n\le5$ the reachable positions were enumerated without symmetry, and for
+$n=6$ up to symmetry. The ratio of the two counts is $3.67$ for $n=4$ and $3.78$
+for $n=5$; the count of all positions for $n=6$, and the counts up to symmetry
+for $n=7$ and $n=8$, are obtained from the other count with the ratio $3.8$. From $n=3$ on the count grows by a factor between $39$
+and $45$ per added pawn, falling slowly, and the ratio of the combinatorial upper
+bound to the exact count grows by a factor of $3.2$ to $3.9$. Continuing either trend gives
+about $7\times10^{10}$ positions for $n=7$ and about $2.5\times10^{12}$ for
+$n=8$. These two figures are extrapolations and could be off by a small factor.
+
+For comparison, Connect Four has $4.5\times10^{12}$ positions
+\cite{edelkamp2008} and awari about $10^{12}$ \cite{allis1994,romein2003}, both
+close to the eight-pawn game; nine men's morris has about $10^{10}$
+\cite{gasser1996} and checkers about $5\times10^{20}$ \cite{schaeffer2007}. The
+game-tree complexity of the eight-pawn game, about $10^{33}$, is near the
+estimates of $10^{32}$ for awari and $10^{31}$ for checkers and above the
+$10^{21}$ of Connect Four \cite{allis1994}. By both measures the eight-pawn
+game is therefore of a size that has been within reach of exhaustive methods
+for some time; what the complexity figures do not show is how much of the space
+a proof of the value must visit, which is the subject of
+Sections~\ref{sec:results} and~\ref{sec:ablation}.
+
+The game is wide and shallow: the number of positions grows exponentially with
+$n$, while the game length grows roughly linearly, at about four plies per
+added pawn.
+\revend

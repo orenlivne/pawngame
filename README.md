@@ -80,6 +80,16 @@ principal variation:
 #    pv: b2b4 a7a5 b4a5 ...
 ```
 
+Analysis modes added for the journal revision (all in `pawnsolver_par`):
+
+```bash
+./src/cpp/pawnsolver_par 5 loss --colorsym --racecheck --bits=26   # race test vs search on every reachable position
+./src/cpp/pawnsolver_par 6 loss --racefuzz=1000000 --bits=26       # ... and on random positions (up to 6 pawns a side)
+./src/cpp/pawnsolver_par 5 loss --no-sym --enumerate --bits=28     # count reachable positions, longest possible game
+./src/cpp/pawnsolver_par 6 loss --colorsym --dtw --bits=27         # depth to win and a line of longest resistance
+./src/cpp/pawnsolver_par 7 loss --colorsym --threads=8 --no-race   # ablation: also --race=triangle|cone, --no-sym, --boardmirror, --minsub=1
+```
+
 Flags: `loss|draw` (ruleset), `--colorsym` (color symmetry), `--threads=N`,
 `--minsub=T` (subtree-storage threshold; larger = less memory, more recompute),
 `--bits=K` (transposition table has `2**K` slots), `--noep` (disable en passant),
@@ -148,6 +158,7 @@ Each paper artifact maps to a command (all outputs also archived in `gcp/results
 | Table: tablebase vs Stockfish   | `./reproduce.sh stockfish` |
 | Principal variations (appendix)  | `pawnsolver_par n rule --pv` → `paper/pv_to_san.py` |
 | draw-rule $n=8$ (needs ~256 GB)  | `gcp/startup.sh` on a Google Cloud `n2-highmem-32` |
+| Revision: all tables, ablation, race check, depth to win | `results/revision/run_all.sh`, `run_post.sh`, then `python results/revision/make_tables.py` |
 
 The largest solve (draw-rule $n=8$, ~58 GB table) needs a big-memory machine; the
 cloud recipe used for the paper is in [`gcp/`](gcp/) (`startup.sh` builds, solves
@@ -188,11 +199,18 @@ results/          small precomputed tablebases (n<=4, Python pickle)
 
 ## How the solver works
 
-The game is a finite DAG (every move advances a pawn, so play ends within 96 plies,
-with no repetitions), hence solvable by retrograde/negamax search. Speed comes from
-(1) a **proved passed-pawn race evaluator** that settles many nodes without
-expanding them (exact under the loss rule; two-sided bounds under the draw rule),
-(2) the board **symmetry group** (left–right mirror × color-swap-with-flip),
+The game is a finite DAG (every move advances a pawn, and a pawn makes at most five
+moves that do not end the game, so play ends within 10n+1 = 81 plies for n = 8,
+with no repetitions), hence solvable by negamax search. Speed comes from
+(1) a **proved passed-pawn race test** that settles many nodes without
+expanding them (exact under the loss rule; one-sided bounds under the draw rule).
+A pawn counts as an unstoppable passer only if no enemy pawn can ever *reach* the
+squares ahead of it, including by capturing the owner's other pawns
+(`--race=reach`, the default). The test of the first submission looked only at
+enemy pawns already on the three files ahead; a reviewer showed that this is not
+sound (White a4, b6 v Black c7, Black to move), and `--racecheck` confirms it on
+reachable positions. It is kept as `--race=cone` for comparison only.
+(2) the **symmetry group** (mirror of the n starting files × color-swap-with-flip),
 (3) a packed **transposition table** (16 bytes/position), and (4) a **lock-free
 parallel search** over that shared table. Correctness never depends on the
 shortcuts: each is cross-checked against unpruned search. Details in the paper.

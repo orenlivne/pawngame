@@ -1,0 +1,25 @@
+### SOLVE n=8 rule=loss minsub=16 
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=1566737238 (25.1GB) visits=18513445523 1064.78s (17.4M/s)
+optimal_first_moves: b2b4 c2c4 f2f4 g2g4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=+1 g2g3=-1 g2g4=+1 h2h3=-1 h2h4=-1
+pv: b2b4 a7a5 b4a5 b7b5 a5b6 c7b6 a2a4 b6b5 a4b5 d7d5 b5b6 d5d4 b6b7 d4d3 c2d3 e7e5 b7b8
+### SOLVE n=8 rule=draw minsub=64 
+n=8 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=64 threads=32 value=1 (WHITE wins) stored=3616012677 (57.9GB) visits=171960199162 4980.45s (34.5M/s)
+optimal_first_moves: b2b4 c2c4 f2f4 g2g4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=+1 g2g3=-1 g2g4=+1 h2h3=-1 h2h4=-1
+pv: b2b4 a7a5 b4a5 b7b5 a5b6 c7b6 a2a4 b6b5 a4b5 d7d5 b5b6 d5d4 b6b7 d4d3 c2d3 e7e5 b7b8
+### SOLVE n=8 rule=loss minsub=16 --noep
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=1783763533 (28.5GB) visits=20876984972 1371.17s (15.2M/s)
+optimal_first_moves: b2b4 g2g4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=-1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=-1 g2g3=-1 g2g4=+1 h2h3=-1 h2h4=-1
+pv: b2b4 a7a5 b4a5 b7b5 a5a6 b5b4 a6a7 b4b3 a2b3 c7c5 a7a8
+### SOLVE n=8 rule=draw minsub=64 --noep
+n=8 rule=draw justify=left sym=1 colorsym=1 race=1 minsub=64 threads=32 value=0 (DRAW) stored=4117544695 (65.9GB) visits=190291034719 6350.78s (30.0M/s)
+optimal_first_moves: a2a3 a2a4 b2b3 b2b4 c2c4 d2d3 d2d4 e2e3 e2e4 f2f4 g2g3 g2g4 h2h3 h2h4
+first_move_values: a2a3=0 a2a4=0 b2b3=0 b2b4=0 c2c3=-1 c2c4=0 d2d3=0 d2d4=0 e2e3=0 e2e4=0 f2f3=-1 f2f4=0 g2g3=0 g2g4=0 h2h3=0 h2h4=0
+pv: a2a4 a7a5 d2d4 f7f5 d4d5 f5f4 e2e4 f4f3 g2f3 g7g5 e4e5 h7h5 e5e6 d7e6 d5e6 h5h4 f3f4 g5f4 c2c3 f4f3 b2b4 a5b4 c3b4 h4h3 a4a5 c7c6 a5a6 b7a6 b4b5 a6b5
+### SOLVE n=8 rule=loss minsub=16 --pass
+n=8 rule=loss justify=left sym=1 colorsym=1 race=1 minsub=16 threads=32 value=1 (WHITE wins) stored=5178601111 (82.9GB) visits=64712980196 4235.83s (15.3M/s)
+optimal_first_moves: b2b4 c2c4 f2f4 g2g4
+first_move_values: a2a3=-1 a2a4=-1 b2b3=-1 b2b4=+1 c2c3=-1 c2c4=+1 d2d3=-1 d2d4=-1 e2e3=-1 e2e4=-1 f2f3=-1 f2f4=+1 g2g3=-1 g2g4=+1 h2h3=-1 h2h4=-1 pass=-1
+pv: b2b4 pass a2a4 pass a4a5 pass b4b5 pass c2c4 pass c4c5 pass d2d4 pass d4d5 pass b5b6 a7b6 c5c6 b6a5 c6b7 pass b7b8

@@ -61,7 +61,7 @@ en passant; alpha–beta search; transposition table; chess endgames
 1. **Oren Livne** (corresponding author; sole author)
    - Email: oren.livne@gmail.com
    - Affiliation: Pine Birch Analytics, LLC
-   - Postal address: 35 Kelinger Rd, Churchville, PA 18966-1033, USA
+   - Postal address: 528 Sprague Rd, Penn Valley, PA 19072-1235, USA
    - ORCID: 0000-0001-6700-483X
 
 ## Declarations
